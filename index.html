@@ -1,0 +1,1000 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pedro W. Borges — UX/UI Product Designer</title>
+<meta name="description" content="Pedro W. Borges, UX/UI Product Designer with over a decade designing product experiences with startups and digital agencies across the globe.">
+<meta name="theme-color" content="#131314">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pedro W. Borges — UX/UI Product Designer">
+<meta property="og:description" content="Over a decade designing product experiences with startups and digital agencies across the globe.">
+<link rel="stylesheet" href="ds/styles.css">
+<link rel="stylesheet" href="ds/site.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="favicon.svg">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="ds/styles.css">
+<script src="ds/_ds_bundle.js"></script>
+<style>
+body { margin: 0; background: var(--color-bg); text-wrap: pretty; }
+a { color: var(--color-accent-700); }
+a:hover { color: var(--color-accent); }
+.pwb-mark { display:inline-flex; align-items:flex-end; line-height:1; text-decoration:none; }
+.nav a.pwb-mark, .nav a.pwb-mark:hover, .nav a.pwb-mark:focus-visible, .nav a.pwb-mark[aria-current='page'] { color: var(--color-text); }
+.prop-tab { appearance: none; background: none; border: 0; border-top: 1px solid var(--color-divider); margin: 0; padding: 20px 0 20px 22px; position: relative; display: flex; flex: 1 1 0; align-items: center; gap: 18px; width: 100%; text-align: left; cursor: pointer; font: inherit; color: color-mix(in srgb, var(--color-text) 50%, transparent); transition: color .3s ease; }
+.prop-tab::before { content: ""; position: absolute; left: 0; top: 50%; height: 32px; margin-top: -16px; width: 2px; background: var(--color-accent); transform: scaleY(0); transition: transform .35s cubic-bezier(.2,.8,.2,1); }
+.prop-tab:hover, .prop-tab.on { color: var(--color-text); }
+.prop-tab .n, .prop-tab .t { transition: transform .4s cubic-bezier(.2,.8,.2,1); }
+.prop-tab.on .n, .prop-tab.on .t { transform: translateX(8px); }
+@media (max-width: 760px) { .prop-panel { min-height: 420px !important; } }
+.prop-tab.on::before { transform: scaleY(1); }
+.prop-tab .n { font-size: 13px; font-weight: 600; letter-spacing: 0.08em; font-feature-settings: 'tnum' 1; color: var(--color-accent); }
+.prop-tab .t { font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: clamp(22px,2.2vw,30px); line-height: 1; text-transform: uppercase; }
+@media (prefers-reduced-motion: reduce) { .prop-tab, .prop-tab::before, .prop-tab .n, .prop-tab .t { transition: none; } }
+.bench-track { display: flex; gap: clamp(16px, 2.5vw, 32px); overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; cursor: grab; overscroll-behavior-x: contain; padding: 2px; }
+.bench-track::-webkit-scrollbar { display: none; }
+.bench-track.dragging { cursor: grabbing; scroll-snap-type: none; user-select: none; }
+.bench-track:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 6px; }
+.bench-slide { flex: 0 0 min(84%, 1040px); scroll-snap-align: center; margin: 0; }
+.bench-frame { overflow: hidden; aspect-ratio: 16 / 9; }
+.bench-frame img { width: 100%; height: 100%; object-fit: cover; display: block; transform: scale(1.08); will-change: transform; pointer-events: none; user-select: none; -webkit-user-drag: none; }
+.bench-btn { appearance: none; width: 52px; height: 52px; padding: 0; border: 1px solid var(--color-divider); background: transparent; color: var(--color-text); display: inline-grid; place-items: center; cursor: pointer; transition: border-color .25s ease, color .25s ease; }
+.bench-btn:hover, .bench-btn:focus-visible { border-color: var(--color-accent); color: var(--color-accent); }
+@media (prefers-reduced-motion: reduce) { .bench-frame img { transform: none; } }
+.work-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (max-width: 760px) { .work-grid { grid-template-columns: minmax(0, 1fr); } }
+.status-dot { position: relative; flex: none; border-radius: 50%; }
+.status-dot::after { content: ""; position: absolute; inset: 0; border-radius: 50%; background: var(--color-accent); animation: pwb-pulse 1.8s cubic-bezier(.2,.7,.2,1) infinite; }
+@keyframes pwb-pulse { 0% { transform: scale(1); opacity: .75; } 100% { transform: scale(3.4); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .status-dot::after { animation: none; opacity: 0; } }
+article[data-hover="card"] img[data-thumb] { filter: grayscale(1) brightness(.62) contrast(1.08); transform: scale(1.03) translate3d(var(--tx,0px), var(--ty,0px), 0); transition: filter .7s ease, transform 1.1s cubic-bezier(.2,.8,.2,1); will-change: transform; }
+article[data-hover="card"]:hover img[data-thumb], article[data-hover="card"]:focus-visible img[data-thumb] { filter: none; transform: scale(1.09) translate3d(var(--tx,0px), var(--ty,0px), 0); }
+article[data-hover="card"] > .corner { transition: transform .5s cubic-bezier(.2,.8,.2,1), color .3s ease; }
+article[data-hover="card"]:hover > .corner, article[data-hover="card"]:focus-visible > .corner { color: var(--color-accent); }
+article[data-hover="card"]:hover > .corner.tl, article[data-hover="card"]:focus-visible > .corner.tl { transform: translate(-6px,-6px); }
+article[data-hover="card"]:hover > .corner.tr, article[data-hover="card"]:focus-visible > .corner.tr { transform: translate(6px,-6px); }
+article[data-hover="card"]:hover > .corner.bl, article[data-hover="card"]:focus-visible > .corner.bl { transform: translate(-6px,6px); }
+article[data-hover="card"]:hover > .corner.br, article[data-hover="card"]:focus-visible > .corner.br { transform: translate(6px,6px); }
+article[data-hover="card"] .plus { display: inline-block; transition: transform .5s cubic-bezier(.2,.8,.2,1); }
+article[data-hover="card"]:hover .plus, article[data-hover="card"]:focus-visible .plus { transform: rotate(90deg); }
+@media (prefers-reduced-motion: reduce) { article[data-hover="card"] img[data-thumb] { transform: none !important; transition: filter .3s ease; } article[data-hover="card"] > .corner, article[data-hover="card"] .plus { transform: none !important; } }
+.pwb-mark .pwb-rest { display:inline-block; white-space:pre; max-width:0; opacity:0; overflow:hidden; transition:max-width .5s cubic-bezier(.2,.8,.2,1), opacity .35s ease; }
+.pwb-mark:hover .pwb-rest, .pwb-mark:focus-visible .pwb-rest { max-width:5em; opacity:1; }
+.pwb-mark .pwb-sq { display:inline-block; flex:none; width:.22em; height:.22em; margin:0 0 .12em .12em; background:var(--color-accent); }
+.pwb-mark .pwb-sq { transition:width .4s ease, margin .4s ease, opacity .25s ease; }
+.pwb-mark:hover .pwb-sq, .pwb-mark:focus-visible .pwb-sq { width:0; margin-left:0; opacity:0; }
+.pwb-mark .pwb-dot { display:inline-block; width:.22em; height:.22em; margin-left:.06em; background:var(--color-accent); }
+@media (prefers-reduced-motion: reduce) { .pwb-mark .pwb-rest, .pwb-mark .pwb-sq { transition:none; } }
+html:root { --color-accent: #B6FF1C; --color-accent-2: #B6FF1C; --color-accent-100: oklch(0.97 0.05 128); --color-accent-200: oklch(0.95 0.11 128); --color-accent-300: oklch(0.93 0.19 128); --color-accent-400: oklch(0.86 0.21 128); --color-accent-500: oklch(0.78 0.2 128); --color-accent-600: oklch(0.8 0.21 128); --color-accent-700: oklch(0.52 0.14 128); --color-accent-800: oklch(0.42 0.11 128); --color-accent-900: oklch(0.28 0.07 128); }
+html:root, html[data-theme] { --color-accent-700: var(--color-accent);  --color-bg: color-mix(in oklch, var(--color-neutral-900) 45%, black); --color-text: var(--color-neutral-100); --color-divider: color-mix(in srgb, var(--color-neutral-100) 16%, transparent); color-scheme: dark; }
+</style>
+</helmet>
+<div style="position:relative; overflow-x:clip; color:var(--color-text); font-family:var(--font-body);">
+<sc-if value="{{ ditherBg }}" hint-placeholder-val="{{ true }}">
+  <canvas data-dither="1" aria-hidden="true" style="position:fixed; inset:0; width:100vw; height:100vh; z-index:-1; pointer-events:none; display:block;"></canvas>
+</sc-if>
+
+<sc-if value="{{ showGrid }}" hint-placeholder-val="{{ true }}">
+  <div aria-hidden="true" style="position:fixed; inset:0; z-index:-1; pointer-events:none;">
+    <div style="max-width:1320px; height:100%; margin:0 auto; padding:0 clamp(20px,5vw,72px); display:grid; grid-template-columns:repeat(4,minmax(0,1fr));">
+      <div style="border-left:1px solid color-mix(in srgb, var(--color-text) 6%, transparent);"></div>
+      <div style="border-left:1px solid color-mix(in srgb, var(--color-text) 6%, transparent);"></div>
+      <div style="border-left:1px solid color-mix(in srgb, var(--color-text) 6%, transparent);"></div>
+      <div style="border-left:1px solid color-mix(in srgb, var(--color-text) 6%, transparent); border-right:1px solid color-mix(in srgb, var(--color-text) 6%, transparent);"></div>
+    </div>
+  </div>
+</sc-if>
+
+<div data-cursor-el="1" aria-hidden="true" style="position:fixed; left:0; top:0; z-index:90; pointer-events:none; translate:-400px -400px; scale:0.6; opacity:0; transition:opacity 180ms ease, scale 260ms cubic-bezier(.2,.7,.2,1);">
+  <div style="margin:-28px 0 0 -76px; width:152px; height:56px; box-sizing:border-box; border:5px solid var(--color-accent); background:transparent; display:flex; align-items:center; justify-content:center; font-family:var(--font-heading); font-weight:var(--font-heading-weight); font-size:19px; letter-spacing:0.04em; text-transform:uppercase; color:var(--color-accent);">Contact me</div>
+</div>
+<header style="position:fixed; top:0; left:0; right:0; z-index:60; background:color-mix(in srgb, var(--color-bg) 88%, transparent); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px);">
+  <nav class="nav" style="max-width:1320px; margin:0 auto; padding:14px clamp(20px,5vw,72px); gap:clamp(16px,3vw,40px);">
+    <a href="#top" onClick="{{ go }}" class="nav-brand pwb-mark" data-hover="logo" aria-label="Pedro W. Borges" style="font-size:26px; letter-spacing:0.02em; text-transform:uppercase;">P<span class="pwb-rest" data-shuffle="1">edro </span>W<span class="pwb-rest"><i class="pwb-dot" aria-hidden="true"></i> </span>B<span class="pwb-rest" data-shuffle="1">orges</span><i class="pwb-sq" aria-hidden="true"></i></a>
+    <a href="#about" onClick="{{ go }}" data-hover="link" data-shuffle="1" aria-current="{{ curAbout }}" style="text-transform:uppercase; letter-spacing:0.08em; font-size:13px; font-weight:500;">About</a>
+    <a href="#work" onClick="{{ go }}" data-hover="link" data-shuffle="1" aria-current="{{ curWork }}" style="text-transform:uppercase; letter-spacing:0.08em; font-size:13px; font-weight:500;">Work</a>
+    <a href="#contact" onClick="{{ go }}" data-hover="link" data-shuffle="1" aria-current="{{ curContact }}" style="text-transform:uppercase; letter-spacing:0.08em; font-size:13px; font-weight:500;">Contact</a>
+  </nav>
+  <div style="height:1px; background:var(--color-divider);">
+    <div ref="{{ progressRef }}" style="height:1px; background:var(--color-accent); transform-origin:0 50%; transform:scaleX(0);"></div>
+  </div>
+</header>
+
+<section id="top" data-screen-label="Hero" style="position:relative; min-height:100vh; max-width:1320px; margin:0 auto; padding:120px clamp(20px,5vw,72px) 40px; display:flex; flex-direction:column; justify-content:space-between; gap:48px;">
+  <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:24px;">
+    <div style="display:flex; flex-direction:column; gap:6px;">
+      <span style="font-size:12px; letter-spacing:0.08em; text-transform:uppercase; font-weight:600; color:var(--color-accent-700);">Role</span>
+      <span style="font-size:15px;">UX/UI Product Designer</span>
+    </div>
+    <div style="display:flex; flex-direction:column; gap:6px;">
+      <span style="font-size:12px; letter-spacing:0.08em; text-transform:uppercase; font-weight:600; color:var(--color-accent-700);">Experience</span>
+      <span style="font-size:15px;">10+ years</span>
+    </div>
+    <div style="display:flex; flex-direction:column; gap:6px;">
+      <span style="font-size:12px; letter-spacing:0.08em; text-transform:uppercase; font-weight:600; color:var(--color-accent-700);">Status</span>
+      <span style="font-size:15px; display:flex; align-items:center; gap:8px;"><i class="status-dot" style="width:7px; height:7px; background:var(--color-accent); display:block;"></i>Open to new opportunities</span>
+    </div>
+  </div>
+
+  <h1 style="margin:0; font-family:var(--font-heading); font-weight:var(--font-heading-weight); text-transform:uppercase; font-size:clamp(76px,17vw,270px); line-height:0.86; letter-spacing:-0.005em; display:flex; flex-direction:column;">
+    <span data-px="-0.35" style="display:block; clip-path:inset(-2% -100vw -2% -100vw);"><span data-intro="0" style="display:block; margin-left:-0.04em;">Pedro W<span style="color:var(--color-accent);">.</span></span></span>
+    <span data-px="0.35" style="display:block; text-align:right; clip-path:inset(-2% -100vw -2% -100vw);"><span data-intro="1" style="display:block;">Borges</span></span>
+  </h1>
+
+  <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-end; gap:24px; border-top:1px solid var(--color-divider); padding-top:20px;">
+    <p data-reveal="200" style="margin:0; max-width:46ch; font-size:17px; line-height:1.5;">Over a decade designing product experiences with startups and digital agencies across the globe.</p>
+    <a href="#about" onClick="{{ go }}" style="display:flex; align-items:center; gap:10px; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; font-weight:600; text-decoration:none; color:var(--color-text);">Scroll
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"></path><path d="m19 12-7 7-7-7"></path></svg>
+    </a>
+  </div>
+</section>
+
+<section id="about" data-screen-label="About" style="max-width:1320px; margin:0 auto; padding:140px clamp(20px,5vw,72px) 160px; display:flex; flex-direction:column; gap:64px;">
+  <div style="display:flex; flex-direction:column; gap:12px;">
+    <span style="font-size:13px; letter-spacing:0.08em; text-transform:uppercase; font-weight:600; color:var(--color-accent-700);">01 · About</span>
+    <div style="height:1px; background:var(--color-divider);"></div>
+  </div>
+
+  <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr)); gap:56px clamp(32px,6vw,112px); align-items:start;">
+    <a href="#contact" onClick="{{ go }}" data-hover="contact" data-cursor="contact" aria-label="Contact me" style="display:block; max-width:460px; width:100%; cursor:none; text-decoration:none;">
+    <figure class="blueprint" data-reveal="0" style="margin:0; aspect-ratio:4/5; width:100%;">
+      <div style="position:absolute; inset:0; overflow:hidden;">
+        <div data-py="0.1" data-clamp="1" style="position:absolute; left:0; right:0; top:-12%; height:124%;">
+          <img data-thumb="1" src="assets/portrait.jpg" alt="Pedro W. Borges" style="width:100%; height:100%; object-fit:cover; display:block;">
+        </div>
+      </div>
+      <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+    </figure>
+    </a>
+
+    <div style="display:flex; flex-direction:column; gap:56px;">
+      <p data-reveal="0" style="margin:0; font-size:clamp(22px,2.3vw,30px); line-height:1.4; font-weight:400;">I'm thrilled to have you here at my portfolio. With over a decade of experience in design, I've had the privilege of collaborating with startups and digital agencies in Brazil 🇧🇷 and across the globe. Here you'll find a curated selection of my recent projects, that translate my passion for design.</p>
+
+      <div data-reveal="100" style="display:flex; flex-direction:column; gap:16px;">
+        <h2 style="margin:0; font-size:24px; letter-spacing:0.02em; text-transform:uppercase;">Experience</h2>
+        <div role="list" style="display:flex; flex-direction:column; border-top:1px solid var(--color-divider);">
+          <sc-for list="{{ experience }}" as="x" hint-placeholder-count="5">
+            <div role="listitem" style="display:grid; grid-template-columns:minmax(0,1fr) auto; gap:16px; align-items:center; padding:14px 0; border-bottom:1px solid color-mix(in srgb, var(--color-text) 8%, transparent);">
+              <div style="display:flex; flex-direction:column; gap:2px; min-width:0;">
+                <span style="font-family:var(--font-heading); font-weight:var(--font-heading-weight); font-size:20px; text-transform:uppercase; letter-spacing:0.02em;">{{ x.co }}</span>
+                <span style="font-size:14px; color:color-mix(in srgb, var(--color-text) 75%, transparent);">{{ x.loc }}</span>
+              </div>
+              <div style="display:flex; flex-direction:column; align-items:flex-end; gap:4px; text-align:right;">
+                <span style="font-size:15px;">{{ x.role }}</span>
+                <span style="font-size:13px; white-space:nowrap; font-feature-settings:'tnum' 1; color:color-mix(in srgb, var(--color-text) 75%, transparent);">{{ x.when }}</span>
+              </div>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+
+      <div data-reveal="150" style="display:flex; flex-direction:column; gap:16px;">
+        <h2 style="margin:0; font-size:24px; letter-spacing:0.02em; text-transform:uppercase;">Skills</h2>
+        <div style="display:flex; flex-wrap:wrap; gap:8px;">
+          <sc-for list="{{ skills }}" as="s" hint-placeholder-count="16">
+            <span class="tag tag-outline" style="font-size:13px; padding:5px 12px; color:var(--color-accent-700); border-color:var(--color-accent);">{{ s }}</span>
+          </sc-for>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="work" data-screen-label="Work" style="position:relative;">
+  <div style="max-width:1320px; margin:0 auto; padding:40px clamp(20px,5vw,72px) 0; display:flex; flex-direction:column; gap:12px;">
+    <div style="display:flex; justify-content:space-between; gap:16px;">
+      <span style="font-size:13px; letter-spacing:0.08em; text-transform:uppercase; font-weight:600; color:var(--color-accent-700);">02 · Selected work</span>
+      <span style="font-size:13px; letter-spacing:0.08em; text-transform:uppercase; font-weight:600; color:var(--color-accent-700);">{{ projectCountLabel }} Projects</span>
+    </div>
+    <div style="height:1px; background:var(--color-divider);"></div>
+  </div>
+  <div style="padding:48px 0 96px; overflow:hidden;">
+    <div data-px="0.5" aria-hidden="true" style="white-space:nowrap; font-family:var(--font-heading); font-weight:var(--font-heading-weight); text-transform:uppercase; font-size:clamp(80px,14vw,220px); line-height:0.9; margin-left:-40vw;">Selected work — Selected work — Selected work</div>
+  </div>
+
+  <div class="work-grid" style="max-width:1320px; margin:0 auto; padding:0 clamp(20px,5vw,72px) 160px; box-sizing:border-box; display:grid; gap:32px;">
+    <sc-for list="{{ projects }}" as="p" hint-placeholder-count="5">
+      <article class="blueprint" data-hover="card" data-reveal="{{ p.delay }}" data-screen-label="{{ p.label }}" tabindex="0" role="button" aria-label="{{ p.aria }}" onClick="{{ p.open }}" onKeyDown="{{ p.key }}" style="grid-column:{{ p.span }}; min-width:0; min-height:{{ p.minH }}; box-sizing:border-box; padding:28px; display:flex; flex-direction:column; cursor:pointer; isolation:isolate;">
+        <div style="position:absolute; inset:0; overflow:hidden; z-index:0;">
+          <div style="position:absolute; inset:0;">
+            <img data-thumb="1" alt="" style="width:100%; height:100%; object-fit:cover; display:block;">
+          </div>
+        </div>
+        <div data-media="1" data-bright="1" style="position:absolute; inset:0; overflow:hidden; z-index:1; pointer-events:none;">
+          <canvas data-bulge="1" style="position:absolute; inset:0; width:100%; height:100%; display:block; opacity:0;"></canvas>
+        </div>
+        <div aria-hidden="true" style="position:absolute; inset:0; z-index:1; pointer-events:none; background:linear-gradient(to top, color-mix(in srgb, var(--color-bg) 88%, transparent) 0%, color-mix(in srgb, var(--color-bg) 40%, transparent) 45%, transparent 70%), linear-gradient(to bottom, color-mix(in srgb, var(--color-bg) 45%, transparent) 0%, transparent 28%);"></div>
+        <div style="position:relative; z-index:2; pointer-events:none; flex:1; display:flex; flex-direction:column; justify-content:space-between; gap:48px;">
+          <div style="display:flex; justify-content:flex-start; align-items:center; gap:16px;">
+            <span data-shuffle="1" class="tag tag-outline" style="font-size:12px; letter-spacing:0.04em; text-transform:uppercase; background:color-mix(in srgb, var(--color-bg) 85%, transparent); backdrop-filter:blur(6px); -webkit-backdrop-filter:blur(6px); border:1px solid var(--color-accent); color:var(--color-accent);">{{ p.sector }}</span>
+          </div>
+          <div style="display:flex; flex-direction:column; gap:20px;">
+            <h3 data-shuffle="1" style="margin:0 0 0 -0.03em; font-size:clamp(48px,6vw,96px); line-height:0.9; text-transform:uppercase; letter-spacing:0; color:var(--color-text);">{{ p.name }}</h3>
+            <span style="display:flex; align-items:center; gap:10px; font-size:13px; letter-spacing:0.08em; text-transform:uppercase; font-weight:600; color:var(--color-text);"><span class="plus" style="color:var(--color-accent);">+</span><span data-shuffle="1">View project</span></span>
+          </div>
+        </div>
+        <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+      </article>
+    </sc-for>
+  </div>
+</section>
+
+<section id="contact" data-screen-label="Contact" style="position:relative; z-index:1; min-height:100vh; background:#121212; color:var(--color-neutral-100); display:flex; flex-direction:column; justify-content:space-between; overflow:hidden;">
+  <div style="max-width:1320px; width:100%; box-sizing:border-box; margin:0 auto; padding:120px clamp(20px,5vw,72px) 0; display:flex; flex-direction:column; gap:12px;">
+    <span style="font-size:13px; letter-spacing:0.08em; text-transform:uppercase; font-weight:600; color:var(--color-accent-300);">03 · Contact</span>
+    <div style="height:1px; background:color-mix(in srgb, var(--color-neutral-100) 22%, transparent);"></div>
+  </div>
+
+  <div style="padding:40px 0;">
+    <div data-px="-0.5" aria-hidden="true" style="white-space:nowrap; font-family:var(--font-heading); font-weight:var(--font-heading-weight); text-transform:uppercase; font-size:clamp(80px,15vw,240px); line-height:0.9;">Let's work together — Let's work together — Let's work together</div>
+  </div>
+
+  <div style="max-width:1320px; width:100%; box-sizing:border-box; margin:0 auto; padding:0 clamp(20px,5vw,72px) 40px; display:flex; flex-direction:column; gap:72px;">
+    <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr)); gap:40px clamp(32px,6vw,112px); align-items:end;">
+      <div data-reveal="0" style="display:flex; flex-direction:column; gap:24px;">
+        <p style="margin:0; font-size:clamp(20px,2vw,26px); line-height:1.4; max-width:30ch;">Open to new opportunities in product design.</p>
+        <a href="mailto:hello@pedrowborges.com" style="color:var(--color-neutral-100); font-family:var(--font-heading); font-weight:var(--font-heading-weight); font-size:clamp(28px,3.6vw,52px); line-height:1; text-decoration:none; border-bottom:1px solid var(--color-accent-400); padding-bottom:10px; align-self:flex-start;" style-hover="color:var(--color-accent-300);">hello@pedrowborges.com</a>
+      </div>
+      <div data-reveal="100" style="display:flex; flex-direction:column;">
+        <sc-for list="{{ socials }}" as="s" hint-placeholder-count="3">
+          <a href="{{ s.href }}" target="_blank" rel="noopener" style="display:flex; justify-content:space-between; align-items:center; padding:18px 0; border-top:1px solid color-mix(in srgb, var(--color-neutral-100) 22%, transparent); color:var(--color-neutral-100); text-decoration:none; font-family:var(--font-heading); font-weight:var(--font-heading-weight); font-size:28px; text-transform:uppercase; letter-spacing:0.02em;" data-hover="link" style-hover="color:var(--color-accent-300); padding-left:12px;"><span data-shuffle="1">{{ s.name }}</span>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+          </a>
+        </sc-for>
+      </div>
+    </div>
+    <div style="display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; font-size:13px; letter-spacing:0.04em; color:var(--color-accent-300);">
+      <span>© 2026 Pedro W. Borges</span>
+      <a href="#top" onClick="{{ go }}" style="display:flex; align-items:center; gap:8px; color:var(--color-accent-300); text-decoration:none; text-transform:uppercase; letter-spacing:0.08em;" data-hover="link" style-hover="color:var(--color-neutral-100);"><span data-shuffle="1">Back to top</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 7-7 7 7"></path><path d="M12 19V5"></path></svg>
+      </a>
+    </div>
+  </div>
+</section>
+<sc-if value="{{ hasSel }}" hint-placeholder-val="{{ false }}">
+  <div data-overlay="1" role="dialog" aria-modal="true" aria-label="{{ sel.name }}" style="position:fixed; left:0; right:0; bottom:0; top:65px; z-index:35; background:var(--color-bg); color:var(--color-text); overflow-y:auto; overscroll-behavior:contain; font-family:var(--font-body);">
+    <div style="position:sticky; top:0; z-index:2; background:color-mix(in srgb, var(--color-bg) 88%, transparent); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); border-bottom:1px solid var(--color-divider);">
+      <div style="max-width:1320px; margin:0 auto; padding:10px clamp(20px,5vw,72px); box-sizing:border-box; display:flex; justify-content:space-between; align-items:center; gap:16px;">
+        <span style="font-size:13px; letter-spacing:0.08em; font-weight:600; font-feature-settings:'tnum' 1; color:var(--color-accent);">{{ sel.count }}</span>
+        <div style="display:flex; gap:12px;">
+          <button type="button" class="btn btn-secondary" data-hover="link" onClick="{{ nextSel }}" style="color:var(--color-text); gap:8px; text-transform:uppercase; letter-spacing:0.06em;"><span data-shuffle="1">Next project</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+          </button>
+          <button type="button" class="btn btn-primary" data-hover="link" onClick="{{ closeSel }}" style="gap:8px; text-transform:uppercase; letter-spacing:0.06em;"><span data-shuffle="1">Close</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div style="max-width:1320px; margin:0 auto; padding:72px clamp(20px,5vw,72px) 0; box-sizing:border-box; display:flex; flex-direction:column; gap:96px;">
+      <header style="display:flex; flex-direction:column; gap:28px;">
+        <div style="display:flex;"><span class="tag tag-outline" style="font-size:12px; letter-spacing:0.04em; text-transform:uppercase; background:transparent; border:1px solid var(--color-accent); color:var(--color-accent);">{{ sel.sector }}</span></div>
+        <h2 data-shuffle="1" style="margin:0 0 0 -0.03em; font-size:clamp(64px,12vw,200px); line-height:0.86; text-transform:uppercase; letter-spacing:0;">{{ sel.name }}</h2>
+      </header>
+
+      <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr)); gap:56px clamp(32px,6vw,112px); align-items:start;">
+        <figure class="blueprint" data-ov-reveal="1" style="margin:0;">
+          <div style="overflow:hidden; aspect-ratio:{{ sel.heroRatio }};"><img data-src="{{ sel.hero }}" alt="{{ sel.name }}" style="width:100%; height:100%; object-fit:cover; display:block;"></div>
+          <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        </figure>
+        <div style="position:sticky; top:96px; display:flex; flex-direction:column; gap:40px;">
+          <div style="display:flex; flex-direction:column; gap:12px;">
+            <span style="font-size:12px; letter-spacing:0.08em; text-transform:uppercase; font-weight:600; color:var(--color-accent);">Overview</span>
+            <p style="margin:0; font-size:clamp(19px,1.8vw,24px); line-height:1.45;">{{ sel.desc }}</p>
+          </div>
+          <div style="display:flex; flex-direction:column; gap:12px; border-top:1px solid var(--color-divider); padding-top:24px;">
+            <span style="font-size:12px; letter-spacing:0.08em; text-transform:uppercase; font-weight:600; color:var(--color-accent);">Role</span>
+            <p style="margin:0; font-size:16px; line-height:1.6; color:color-mix(in srgb, var(--color-text) 80%, transparent);">{{ sel.role }}</p>
+          </div>
+          <sc-if value="{{ sel.hasLink }}" hint-placeholder-val="{{ false }}">
+            <div style="display:flex;">
+              <a class="btn btn-secondary" data-hover="link" href="{{ sel.linkHref }}" target="_blank" rel="noopener" style="color:var(--color-text); gap:8px; text-transform:uppercase; letter-spacing:0.06em;"><span data-shuffle="1">{{ sel.linkLabel }}</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+              </a>
+            </div>
+          </sc-if>
+        </div>
+      </div>
+
+      <sc-if value="{{ sel.hasStory }}" hint-placeholder-val="{{ false }}">
+        <section style="display:flex; flex-direction:column; gap:88px;">
+          <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr)); border-top:1px solid var(--color-divider); border-bottom:1px solid var(--color-divider);">
+            <sc-for list="{{ sel.story.facts }}" as="f" hint-placeholder-count="4">
+              <div style="display:flex; flex-direction:column; gap:8px; padding:24px 24px 24px 0;">
+                <span style="font-size:12px; letter-spacing:0.08em; text-transform:uppercase; font-weight:600; color:var(--color-accent);">{{ f.k }}</span>
+                <span style="font-size:15px; line-height:1.45; color:color-mix(in srgb, var(--color-text) 85%, transparent);">{{ f.v }}</span>
+              </div>
+            </sc-for>
+          </div>
+
+          <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr)); gap:48px clamp(32px,6vw,112px); align-items:center;">
+            <figure class="blueprint" data-ov-reveal="1" style="margin:0;">
+              <div style="overflow:hidden; aspect-ratio:{{ sel.story.challengeRatio }};"><img data-src="{{ sel.story.challengeImg }}" alt="{{ sel.story.challengeAlt }}" style="width:100%; height:100%; object-fit:cover; display:block;"></div>
+              <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+            </figure>
+            <div style="display:flex; flex-direction:column; gap:20px;">
+              <span style="font-size:12px; letter-spacing:0.08em; text-transform:uppercase; font-weight:600; color:var(--color-accent);">The challenge</span>
+              <p style="margin:0; font-size:clamp(20px,2vw,28px); line-height:1.45;">{{ sel.story.challenge }}</p>
+            </div>
+          </div>
+
+          <sc-if value="{{ sel.hasProcess }}" hint-placeholder-val="{{ false }}">
+            <div style="display:flex; flex-direction:column; gap:24px;">
+              <span style="font-size:12px; letter-spacing:0.08em; text-transform:uppercase; font-weight:600; color:var(--color-accent);">My process</span>
+              <ol style="list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr)); gap:16px;">
+                <sc-for list="{{ sel.story.process }}" as="ps" hint-placeholder-count="4">
+                  <li class="blueprint" style="display:flex; flex-direction:column; gap:14px; padding:28px;">
+                    <span style="font-family:var(--font-heading); font-weight:var(--font-heading-weight); font-size:clamp(40px,4vw,56px); line-height:0.85; color:var(--color-accent);">{{ ps.n }}</span>
+                    <h3 style="margin:0; font-size:clamp(20px,1.8vw,24px); line-height:1; text-transform:uppercase; letter-spacing:0;">{{ ps.t }}</h3>
+                    <p style="margin:0; font-size:15px; line-height:1.5; color:color-mix(in srgb, var(--color-text) 82%, transparent);">{{ ps.b }}</p>
+                    <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+                  </li>
+                </sc-for>
+              </ol>
+            </div>
+          </sc-if>
+
+          <sc-if value="{{ sel.hasBenchmark }}" hint-placeholder-val="{{ false }}">
+            <div data-bench="1" style="display:flex; flex-direction:column; gap:32px;">
+              <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-end; gap:24px;">
+                <div style="display:flex; flex-direction:column; gap:16px; max-width:64ch;">
+                  <span style="font-size:12px; letter-spacing:0.08em; text-transform:uppercase; font-weight:600; color:var(--color-accent);">Benchmark</span>
+                  <p style="margin:0; font-size:clamp(18px,1.7vw,24px); line-height:1.45;">{{ sel.story.benchmark.text }}</p>
+                </div>
+                <div style="display:flex; gap:8px;">
+                  <button type="button" class="bench-btn" aria-label="Previous benchmark image" onClick="{{ sel.benchPrev }}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"></path><path d="m11 18-6-6 6-6"></path></svg></button>
+                  <button type="button" class="bench-btn" aria-label="Next benchmark image" onClick="{{ sel.benchNext }}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></button>
+                </div>
+              </div>
+              <div class="bench-track" data-bench-track="1" tabindex="0" role="region" aria-label="Benchmark images, scroll sideways" onScroll="{{ sel.benchScroll }}" onPointerDown="{{ sel.benchDown }}" onPointerMove="{{ sel.benchMove }}" onPointerUp="{{ sel.benchUp }}" onPointerCancel="{{ sel.benchUp }}">
+                <sc-for list="{{ sel.story.benchmark.items }}" as="b" hint-placeholder-count="3">
+                  <figure class="bench-slide blueprint">
+                    <div class="bench-frame"><img data-src="{{ b.src }}" data-par="1" alt="{{ b.alt }}" draggable="false"></div>
+                    <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+                  </figure>
+                </sc-for>
+              </div>
+            </div>
+          </sc-if>
+
+          <figure style="margin:0; display:flex; flex-direction:column; gap:20px; padding-left:clamp(20px,3vw,40px); border-left:3px solid var(--color-accent);">
+            <blockquote style="margin:0; font-family:var(--font-heading); font-weight:var(--font-heading-weight); text-transform:uppercase; font-size:clamp(36px,5.2vw,80px); line-height:0.95;">“{{ sel.story.quote }}”</blockquote>
+            <figcaption style="margin:0; font-size:14px; color:color-mix(in srgb, var(--color-text) 70%, transparent);">{{ sel.story.quoteBy }}</figcaption>
+          </figure>
+
+          <sc-if value="{{ sel.hasQuoteImg }}" hint-placeholder-val="{{ false }}">
+            <figure class="blueprint" data-ov-reveal="1" style="margin:0;">
+              <div style="overflow:hidden; aspect-ratio:{{ sel.story.quoteImgRatio }};"><img data-src="{{ sel.story.quoteImg }}" alt="{{ sel.story.quoteImgAlt }}" style="width:100%; height:100%; object-fit:cover; display:block;"></div>
+              <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+            </figure>
+          </sc-if>
+
+          <div style="display:flex; flex-direction:column; gap:12px;">
+            <span style="font-size:12px; letter-spacing:0.08em; text-transform:uppercase; font-weight:600; color:var(--color-accent);">What I proposed</span>
+            <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr)); gap:32px clamp(32px,5vw,80px); align-items:stretch;">
+              <div style="display:flex; flex-direction:column; border-bottom:1px solid var(--color-divider);">
+                <sc-for list="{{ sel.storyItems }}" as="st" hint-placeholder-count="5">
+                  <button type="button" class="{{ st.cls }}" aria-pressed="{{ st.pressed }}" onClick="{{ st.pick }}" onMouseEnter="{{ st.pick }}" onFocus="{{ st.pick }}"><span class="n">{{ st.n }}</span><span class="t">{{ st.t }}</span></button>
+                </sc-for>
+              </div>
+              <div class="blueprint prop-panel" aria-live="polite" style="display:flex; flex-direction:column; justify-content:space-between; gap:40px; padding:clamp(28px,3vw,44px); min-height:340px;">
+                <span class="prop-num" style="font-family:var(--font-heading); font-weight:var(--font-heading-weight); font-size:clamp(96px,11vw,168px); line-height:0.8; color:var(--color-accent);">{{ sel.storyActive.n }}</span>
+                <div style="display:flex; flex-direction:column; gap:14px;">
+                  <h3 style="margin:0; font-size:clamp(28px,2.8vw,40px); line-height:0.95; text-transform:uppercase; letter-spacing:0; min-height:1.9em;">{{ sel.storyActive.t }}</h3>
+                  <p style="margin:0; max-width:46ch; font-size:17px; line-height:1.55; min-height:4.65em; color:color-mix(in srgb, var(--color-text) 82%, transparent);">{{ sel.storyActive.b }}</p>
+                </div>
+                <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+              </div>
+            </div>
+          </div>
+
+          <sc-if value="{{ sel.hasFeature }}" hint-placeholder-val="{{ false }}">
+            <figure class="blueprint" data-ov-reveal="1" style="margin:0;">
+              <div style="overflow:hidden; aspect-ratio:{{ sel.story.featureRatio }};"><img data-src="{{ sel.story.featureImg }}" alt="{{ sel.story.featureAlt }}" style="width:100%; height:100%; object-fit:cover; display:block;"></div>
+              <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+            </figure>
+          </sc-if>
+
+          <div style="display:flex; flex-direction:column; gap:24px;">
+            <span style="font-size:12px; letter-spacing:0.08em; text-transform:uppercase; font-weight:600; color:var(--color-accent);">Impact</span>
+            <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr)); gap:16px;">
+              <sc-for list="{{ sel.story.outcomes }}" as="o" hint-placeholder-count="4">
+                <div class="blueprint" style="display:flex; flex-direction:column; gap:12px; padding:28px;">
+                  <span style="font-family:var(--font-heading); font-weight:var(--font-heading-weight); font-size:clamp(64px,7vw,104px); line-height:0.85; color:var(--color-accent);">{{ o.v }}</span>
+                  <span style="font-size:15px; line-height:1.4;">{{ o.k }}</span>
+                  <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+                </div>
+              </sc-for>
+            </div>
+          </div>
+
+          <sc-if value="{{ sel.hasVideo }}" hint-placeholder-val="{{ false }}">
+            <figure class="blueprint" data-ov-reveal="1" style="margin:0;">
+              <div style="overflow:hidden; aspect-ratio:{{ sel.story.videoRatio }}; background:#000;"><video data-lazy-src="{{ sel.story.video }}" data-poster="{{ sel.story.videoPoster }}" aria-label="{{ sel.story.videoAlt }}" muted loop playsinline preload="none" style="width:100%; height:100%; object-fit:cover; display:block;"></video></div>
+              <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+            </figure>
+          </sc-if>
+        </section>
+      </sc-if>
+
+      <sc-if value="{{ sel.hasGallery }}" hint-placeholder-val="{{ false }}">
+        <section style="display:flex; flex-direction:column; gap:24px;">
+          <div style="display:flex; flex-direction:column; gap:12px;">
+            <span style="font-size:12px; letter-spacing:0.08em; text-transform:uppercase; font-weight:600; color:var(--color-accent);">Screens</span>
+            <div style="height:1px; background:var(--color-divider);"></div>
+          </div>
+          <div style="display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(16px,2.5vw,32px); align-items:start;">
+            <sc-for list="{{ sel.gallery }}" as="g" hint-placeholder-count="4">
+              <figure class="blueprint" data-ov-reveal="1" style="margin:0; grid-column:span {{ g.span }};">
+                <div style="overflow:hidden; aspect-ratio:{{ g.ratio }};">
+                  <sc-if value="{{ g.isVideo }}" hint-placeholder-val="{{ false }}"><video data-src="{{ g.src }}" aria-label="{{ g.label }}" loop playsinline preload="none" style="width:100%; height:100%; object-fit:cover; display:block;"></video></sc-if>
+                  <sc-if value="{{ g.isImage }}" hint-placeholder-val="{{ true }}"><img data-src="{{ g.src }}" alt="" style="width:100%; height:100%; object-fit:cover; display:block;"></sc-if>
+                </div>
+                <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+              </figure>
+            </sc-for>
+          </div>
+        </section>
+      </sc-if>
+
+      <button type="button" data-hover="link" onClick="{{ nextSel }}" style="appearance:none; background:none; border:0; border-top:1px solid var(--color-divider); padding:48px 0 120px; margin:0; text-align:left; cursor:pointer; color:var(--color-text); font:inherit; display:flex; flex-direction:column; gap:16px;" style-hover="color:var(--color-accent);">
+        <span style="font-size:12px; letter-spacing:0.08em; text-transform:uppercase; font-weight:600; color:var(--color-accent);">Next project</span>
+        <span data-shuffle="1" style="font-family:var(--font-heading); font-weight:var(--font-heading-weight); font-size:clamp(56px,10vw,160px); line-height:0.86; text-transform:uppercase;">{{ sel.nextName }}</span>
+      </button>
+    </div>
+  </div>
+</sc-if>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;ditherBg&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Theme&quot;},&quot;parallax&quot;:{&quot;editor&quot;:&quot;range&quot;,&quot;default&quot;:1,&quot;min&quot;:0,&quot;max&quot;:2,&quot;step&quot;:0.1,&quot;tsType&quot;:&quot;number&quot;,&quot;section&quot;:&quot;Motion&quot;},&quot;showGrid&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Layout&quot;}}">
+class Component extends DCLogic {
+  state = { active: '', open: null };
+  CHARS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789#/+';
+  shuffle(el) {
+    let n = el;
+    while (n && n.childNodes.length === 1 && n.firstChild.nodeType === 1) n = n.firstChild;
+    const node = n && n.childNodes.length === 1 && n.firstChild.nodeType === 3 ? n.firstChild : null;
+    if (!node) return;
+    // Read the live text each time (never cache across hovers — list order can change).
+    if (!el._sh || el._node !== node) el._orig = node.nodeValue;
+    clearInterval(el._sh);
+    el._node = node;
+    const orig = el._orig;
+    let f = 0; const total = 12;
+    el._sh = setInterval(() => {
+      f++;
+      if (!node.isConnected || f >= total) { clearInterval(el._sh); el._sh = null; if (node.isConnected) node.nodeValue = orig; return; }
+      const done = Math.floor((f / total) * orig.length);
+      node.nodeValue = orig.split('').map((c, i) => (c === ' ' || i < done) ? c : this.CHARS[Math.floor(Math.random() * this.CHARS.length)]).join('');
+    }, 32);
+  }
+  slotSrc(root) {
+    const th = root && root.querySelector('img[data-thumb]');
+    if (th && th.naturalWidth) return th.currentSrc || th.src;
+    const slot = root && root.querySelector('image-slot');
+    const imgs = slot && slot.shadowRoot ? slot.shadowRoot.querySelectorAll('img') : [];
+    for (const im of imgs) if (im.getAttribute('src') && im.naturalWidth) return im.currentSrc || im.src;
+    return null;
+  }
+  glFor(card) {
+    if (card._gl !== undefined) return card._gl;
+    card._gl = null;
+    const host = card.querySelector('[data-media]');
+    const cv = host && host.querySelector('canvas[data-bulge]');
+    const gl = cv && cv.getContext('webgl', { alpha: true, premultipliedAlpha: false });
+    if (!gl) return null;
+    const sh = (type, src) => { const o = gl.createShader(type); gl.shaderSource(o, src); gl.compileShader(o); return o; };
+    const prog = gl.createProgram();
+    gl.attachShader(prog, sh(gl.VERTEX_SHADER, 'attribute vec2 p; varying vec2 v; void main(){ v = p * 0.5 + 0.5; gl_Position = vec4(p, 0.0, 1.0); }'));
+    gl.attachShader(prog, sh(gl.FRAGMENT_SHADER, [
+      'precision mediump float;',
+      'varying vec2 v; uniform sampler2D t; uniform vec2 m; uniform float b; uniform vec2 cov; uniform float asp; uniform float k;',
+      'void main(){',
+      '  vec2 d = v - m; d.x *= asp;',
+      '  float f = exp(-dot(d, d) / 0.14);',
+      '  vec2 uv = m + (v - m) * (1.0 - b * 0.45 * f);',
+      '  uv = (uv - 0.5) * cov + 0.5;',
+      '  vec4 c = texture2D(t, uv);',
+      '  gl_FragColor = vec4(c.rgb * k, 1.0);',
+      '}'].join('\n')));
+    gl.linkProgram(prog);
+    if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) return null;
+    gl.useProgram(prog);
+    const buf = gl.createBuffer();
+    gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+    gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), gl.STATIC_DRAW);
+    const loc = gl.getAttribLocation(prog, 'p');
+    gl.enableVertexAttribArray(loc);
+    gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
+    const tex = gl.createTexture();
+    gl.bindTexture(gl.TEXTURE_2D, tex);
+    [gl.TEXTURE_WRAP_S, gl.TEXTURE_WRAP_T].forEach((k) => gl.texParameteri(gl.TEXTURE_2D, k, gl.CLAMP_TO_EDGE));
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+    const u = (n) => gl.getUniformLocation(prog, n);
+    card._gl = { gl, cv, host, u: { m: u('m'), b: u('b'), cov: u('cov'), asp: u('asp'), k: u('k') }, k: parseFloat(host.dataset.bright || '0.55'), m: [0.5, 0.5], tm: [0.5, 0.5], b: 0, tb: 0, ready: false, src: null };
+    return card._gl;
+  }
+  glLoad(st, src) {
+    if (!src || st.src === src) return;
+    st.src = src; st.ready = false;
+    const im = new Image();
+    im.crossOrigin = 'anonymous';
+    im.onload = () => {
+      const gl = st.gl;
+      gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL, true);
+      try { gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, im); } catch (e) { return; }
+      st.iw = im.naturalWidth; st.ih = im.naturalHeight; st.ready = true;
+      this.glLoop(st);
+    };
+    im.src = src;
+  }
+  glLoop(st) {
+    if (st.raf) return;
+    const step = () => {
+      st.raf = null;
+      if (!st.ready) return;
+      const gl = st.gl, r = st.host.getBoundingClientRect(), dpr = Math.min(2, window.devicePixelRatio || 1);
+      const w = Math.max(1, Math.round(r.width * dpr)), h = Math.max(1, Math.round(r.height * dpr));
+      if (st.cv.width !== w || st.cv.height !== h) { st.cv.width = w; st.cv.height = h; }
+      gl.viewport(0, 0, w, h);
+      st.m[0] += (st.tm[0] - st.m[0]) * 0.14; st.m[1] += (st.tm[1] - st.m[1]) * 0.14;
+      st.b += (st.tb - st.b) * 0.08;
+      const ca = r.width / r.height, ia = st.iw / st.ih;
+      gl.uniform2f(st.u.cov, ca > ia ? 1 : ca / ia, ca > ia ? ia / ca : 1);
+      gl.uniform1f(st.u.asp, ca);
+      gl.uniform2f(st.u.m, st.m[0], st.m[1]);
+      gl.uniform1f(st.u.b, st.b);
+      gl.uniform1f(st.u.k, st.k);
+      gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+      st.cv.style.opacity = String(Math.min(1, st.b * 1.6).toFixed(3));
+      const moving = Math.abs(st.tb - st.b) > 0.002 || Math.abs(st.tm[0] - st.m[0]) + Math.abs(st.tm[1] - st.m[1]) > 0.001;
+      if (moving) st.raf = requestAnimationFrame(step);
+      else if (st.tb === 0) st.cv.style.opacity = '0';
+    };
+    st.raf = requestAnimationFrame(step);
+  }
+  pointerUv(st, e) {
+    const r = st.host.getBoundingClientRect();
+    return [Math.max(0, Math.min(1, (e.clientX - r.left) / r.width)), Math.max(0, Math.min(1, 1 - (e.clientY - r.top) / r.height))];
+  }
+  bulgeIn(card, e) {
+    return; // WebGL bulge disabled
+    if (this.reduce) return;
+    const st = this.glFor(card); if (!st) return;
+    this.glLoad(st, this.slotSrc(card));
+    const p = this.pointerUv(st, e);
+    st.tm = p; if (st.b < 0.01) st.m = p.slice(); st.tb = 1;
+    this.glLoop(st);
+  }
+  bulgeOut(card) {
+    const st = card._gl; if (!st) return;
+    st.tb = 0; this.glLoop(st);
+  }
+  cursorEl() { return this._cur || (this._cur = document.querySelector('[data-cursor-el]')); }
+  cursorShow(on, e) {
+    const c = this.cursorEl(); if (!c) return;
+    if (e) c.style.translate = e.clientX + 'px ' + e.clientY + 'px';
+    c.style.opacity = on ? '1' : '0';
+    c.style.scale = on ? '1' : '0.6';
+  }
+  onMove = (e) => {
+    const cz = e.target.closest && e.target.closest('[data-cursor]');
+    if (cz) { const c = this.cursorEl(); if (c) c.style.translate = e.clientX + 'px ' + e.clientY + 'px'; }
+    const card = e.target.closest && e.target.closest('[data-hover="card"]');
+    if (!card) return;
+    const cr = card.getBoundingClientRect();
+    card.style.setProperty('--tx', ((((e.clientX - cr.left) / cr.width) - 0.5) * -18).toFixed(1) + 'px');
+    card.style.setProperty('--ty', ((((e.clientY - cr.top) / cr.height) - 0.5) * -18).toFixed(1) + 'px');
+    if (!card._gl) return;
+    card._gl.tm = this.pointerUv(card._gl, e);
+    this.glLoop(card._gl);
+  };
+  onOver = (e) => {
+    const h = e.target.closest && e.target.closest('[data-hover]');
+    if (!h || (e.relatedTarget && h.contains(e.relatedTarget))) return;
+    const items = h.hasAttribute('data-shuffle') ? [h] : [];
+    items.push(...h.querySelectorAll('[data-shuffle]'));
+    items.forEach((el) => this.shuffle(el));
+    if (h.dataset.hover === 'card') this.bulgeIn(h, e);
+    if (h.dataset.cursor) this.cursorShow(true, e);
+  };
+  onOut = (e) => {
+    const h = e.target.closest && e.target.closest('[data-hover="card"], [data-cursor]');
+    if (!h || (e.relatedTarget && h.contains(e.relatedTarget))) return;
+    this.bulgeOut(h);
+    if (h.dataset.hover === 'card') { h.style.removeProperty('--tx'); h.style.removeProperty('--ty'); }
+    if (h.dataset.cursor) this.cursorShow(false);
+  };
+  onKey = (e) => { if (e.key === 'Escape' && this.state.open !== null) this.closeSel(); };
+  openCard = (e, i) => {
+    const t = e.target;
+    if (t && t.tagName === 'IMAGE-SLOT' && !this.slotSrc(t.parentElement)) return;
+    const card = e.currentTarget;
+    this._srcs = this._srcs || {};
+    this._srcs[i] = this.slotSrc(card);
+    this.setState({ open: i, storyIdx: 0 });
+  };
+  benchUpdate = (t) => {
+    if (!t || this.reduce) return;
+    const tr = t.getBoundingClientRect(); const mid = tr.left + tr.width / 2;
+    t.querySelectorAll('img[data-par]').forEach((im) => {
+      const fr = im.parentElement.getBoundingClientRect();
+      const d = Math.max(-1, Math.min(1, (mid - (fr.left + fr.width / 2)) / tr.width));
+      im.style.transform = `translate3d(${(d * 3.5).toFixed(2)}%, 0, 0) scale(1.08)`;
+    });
+  };
+  benchScroll = (e) => { const t = e.currentTarget; if (t._raf) return; t._raf = requestAnimationFrame(() => { t._raf = 0; this.benchUpdate(t); }); };
+  benchStep = (e, dir) => {
+    const t = e.currentTarget.closest('[data-bench]').querySelector('[data-bench-track]');
+    const sl = t.querySelector('.bench-slide'); const gap = parseFloat(getComputedStyle(t).columnGap) || 24;
+    t.scrollBy({ left: dir * (sl ? sl.getBoundingClientRect().width + gap : t.clientWidth * 0.8), behavior: this.reduce ? 'auto' : 'smooth' });
+  };
+  benchPrev = (e) => this.benchStep(e, -1);
+  benchNext = (e) => this.benchStep(e, 1);
+  benchDown = (e) => {
+    if (e.pointerType !== 'mouse' || e.button !== 0) return;
+    const t = e.currentTarget; t._drag = { x: e.clientX, left: t.scrollLeft, moved: false };
+    t.setPointerCapture && t.setPointerCapture(e.pointerId);
+  };
+  benchMove = (e) => {
+    const t = e.currentTarget; const d = t._drag; if (!d) return;
+    const dx = e.clientX - d.x; if (!d.moved && Math.abs(dx) > 4) { d.moved = true; t.classList.add('dragging'); }
+    if (d.moved) t.scrollLeft = d.left - dx;
+  };
+  benchUp = (e) => {
+    const t = e.currentTarget; const d = t._drag; if (!d) return; t._drag = null;
+    if (!d.moved) return;
+    const tr = t.getBoundingClientRect(); const mid = tr.left + tr.width / 2; let best = null, bd = Infinity;
+    t.querySelectorAll('.bench-slide').forEach((sl) => { const r = sl.getBoundingClientRect(); const dd = Math.abs(r.left + r.width / 2 - mid); if (dd < bd) { bd = dd; best = r.left + r.width / 2 - mid; } });
+    t.classList.remove('dragging');
+    if (best !== null) t.scrollBy({ left: best, behavior: this.reduce ? 'auto' : 'smooth' });
+  };
+  nextSel = () => {
+    const i = (this.state.open + 1) % 5;
+    const card = document.querySelectorAll('[data-hover="card"]')[i];
+    this._srcs = this._srcs || {};
+    this._srcs[i] = this.slotSrc(card);
+    this.setState({ open: i, storyIdx: 0 });
+  };
+  closeSel = () => {
+    if (this.ovIo) this.ovIo.disconnect();
+    const ov = document.querySelector('[data-overlay]');
+    if (this._closing) return;
+    this._closing = true;
+    let fired = false;
+    const done = () => { if (fired) return; fired = true; this._closing = false; document.documentElement.style.overflow = ''; this.setState({ open: null }); };
+    if (!ov || this.reduce) return done();
+    ov.animate([{ clipPath: 'inset(0 0 0 0)' }, { clipPath: 'inset(0 0 100% 0)' }], { duration: 550, easing: 'cubic-bezier(.65,0,.35,1)', fill: 'forwards' }).onfinish = done;
+    setTimeout(done, 620);
+  };
+  isDark() { return true; }
+  applyTheme() { document.documentElement.dataset.theme = 'dark'; }
+  progressRef = React.createRef();
+
+  componentDidMount() {
+    this.reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    this.onScroll = () => { if (!this.raf) this.raf = requestAnimationFrame(this.tick); };
+    window.addEventListener('scroll', this.onScroll, { passive: true });
+    document.addEventListener('scroll', this.onScroll, { passive: true, capture: true });
+    window.addEventListener('resize', this.onScroll);
+    document.addEventListener('mouseover', this.onOver);
+    document.addEventListener('mouseout', this.onOut);
+    document.addEventListener('mousemove', this.onMove, { passive: true });
+    document.addEventListener('keydown', this.onKey);
+    this.applyTheme();
+    this.setThumbs();
+    this.setupReveal();
+    window.addEventListener('pointerdown', this.onDitherDown, { passive: true });
+    this.initDither();
+    this.tick();
+  }
+  initDither() {
+    const cv = document.querySelector('canvas[data-dither]');
+    if (!cv) { if (this._dz) { cancelAnimationFrame(this._dz.raf); this._dz = null; } return; }
+    if (this._dz && this._dz.cv === cv) return;
+    if (this._dz) cancelAnimationFrame(this._dz.raf);
+    const gl = cv.getContext('webgl', { alpha: true, premultipliedAlpha: true, antialias: false });
+    if (!gl) return;
+    const sh = (type, src) => { const o = gl.createShader(type); gl.shaderSource(o, src); gl.compileShader(o); return o; };
+    const prog = gl.createProgram();
+    gl.attachShader(prog, sh(gl.VERTEX_SHADER, 'attribute vec2 p; void main(){ gl_Position = vec4(p, 0.0, 1.0); }'));
+    gl.attachShader(prog, sh(gl.FRAGMENT_SHADER, [
+      'precision highp float;',
+      'uniform vec2 uRes; uniform float uTime; uniform vec3 uColor; uniform float uCell; uniform vec3 uClick[8];',
+      'float hash(vec2 p){ return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }',
+      'float noise(vec2 p){ vec2 i = floor(p), f = fract(p); vec2 u = f * f * (3.0 - 2.0 * f);',
+      '  return mix(mix(hash(i), hash(i + vec2(1.0, 0.0)), u.x), mix(hash(i + vec2(0.0, 1.0)), hash(i + vec2(1.0, 1.0)), u.x), u.y); }',
+      'float fbm(vec2 p){ float v = 0.0, a = 0.5; for (int i = 0; i < 4; i++) { v += a * noise(p); p *= 2.03; a *= 0.5; } return v; }',
+      'float bayer2(vec2 a){ a = floor(a); return fract(a.x / 2.0 + a.y * a.y * 0.75); }',
+      'float bayer4(vec2 a){ return bayer2(0.5 * a) * 0.25 + bayer2(a); }',
+      'float bayer8(vec2 a){ return bayer4(0.5 * a) * 0.25 + bayer2(a); }',
+      'void main(){',
+      '  vec2 cell = floor(gl_FragCoord.xy / uCell);',
+      '  vec2 cc = (cell + 0.5) * uCell;',
+      '  vec2 uv = cc / uRes.y;',
+      '  float n = fbm(uv * 2.2 + vec2(uTime * 0.035, -uTime * 0.025));',
+      '  float v = smoothstep(0.42, 0.85, n) * 0.55;',
+      '  float ring = 0.0;',
+      '  for (int i = 0; i < 8; i++) {',
+      '    vec3 c = uClick[i];',
+      '    float age = uTime - c.z;',
+      '    if (c.z <= 0.0 || age < 0.0 || age > 4.0) continue;',
+      '    float d = length(cc - c.xy) / uRes.y;',
+      '    float w = d - age * 0.45;',
+      '    ring += exp(-w * w * 260.0) * exp(-age * 0.9);',
+      '  }',
+      '  v += ring;',
+      '  float on = step(bayer8(cell), v);',
+      '  vec2 l = fract(gl_FragCoord.xy / uCell) - 0.5;',
+      '  float dotm = smoothstep(0.40, 0.30, length(l));',
+      '  float a = on * dotm;',
+      '  gl_FragColor = vec4(uColor * a, a);',
+      '}'].join('\n')));
+    gl.linkProgram(prog);
+    if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) return;
+    gl.useProgram(prog);
+    gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
+    gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), gl.STATIC_DRAW);
+    const loc = gl.getAttribLocation(prog, 'p');
+    gl.enableVertexAttribArray(loc);
+    gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
+    const U = (n) => gl.getUniformLocation(prog, n);
+    const hex = '#121212';
+    const m = hex.match(/^#?([0-9a-f]{2})([0-9a-f]{2})([0-9a-f]{2})/i) || [0, 'b6', 'ff', '1c'];
+    const col = [1, 2, 3].map((i) => parseInt(m[i], 16) / 255);
+    const st = { cv, gl, u: { res: U('uRes'), time: U('uTime'), color: U('uColor'), cell: U('uCell'), click: U('uClick[0]') }, clicks: new Float32Array(24), ci: 0, t0: performance.now(), raf: 0, lastClick: 0 };
+    this._dz = st;
+    const now = () => (performance.now() - st.t0) / 1000 + 1;
+    st.ripple = (x, y) => {
+      const dpr = st.dpr || 1;
+      st.clicks.set([x * dpr, (window.innerHeight - y) * dpr, now()], (st.ci % 8) * 3);
+      st.ci++; st.lastClick = now();
+    };
+    const frame = () => {
+      st.raf = 0;
+      if (this._dz !== st) return;
+      if (!document.hidden) {
+        const dpr = st.dpr = Math.min(1.5, window.devicePixelRatio || 1);
+        const w = Math.round(window.innerWidth * dpr), h = Math.round(window.innerHeight * dpr);
+        if (cv.width !== w || cv.height !== h) { cv.width = w; cv.height = h; }
+        const t = now();
+        gl.viewport(0, 0, w, h);
+        gl.uniform2f(st.u.res, w, h);
+        gl.uniform1f(st.u.time, this.reduce ? 1 : t);
+        gl.uniform3f(st.u.color, col[0], col[1], col[2]);
+        gl.uniform1f(st.u.cell, Math.round(8 * dpr));
+        gl.uniform3fv(st.u.click, st.clicks);
+        gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+      }
+      if (!this.reduce) st.raf = requestAnimationFrame(frame);
+    };
+    frame();
+  }
+  onDitherDown = (e) => { if (this._dz && !this.reduce) this._dz.ripple(e.clientX, e.clientY); };
+  componentWillUnmount() {
+    if (this._dz) cancelAnimationFrame(this._dz.raf);
+    this._dz = null;
+    window.removeEventListener('pointerdown', this.onDitherDown);
+    window.removeEventListener('scroll', this.onScroll);
+    document.removeEventListener('scroll', this.onScroll, true);
+    window.removeEventListener('resize', this.onScroll);
+    document.removeEventListener('mouseover', this.onOver);
+    document.removeEventListener('mouseout', this.onOut);
+    document.removeEventListener('mousemove', this.onMove);
+    document.removeEventListener('keydown', this.onKey);
+    document.documentElement.style.overflow = '';
+    this.io && this.io.disconnect();
+    cancelAnimationFrame(this.raf);
+  }
+  setThumbs() {
+    const ps = this.buildVals().projects;
+    document.querySelectorAll('article[data-hover="card"]').forEach((card, i) => {
+      const im = card.querySelector('img[data-thumb]');
+      if (im && ps[i] && im.getAttribute('src') !== ps[i].img) { im.src = ps[i].img; if (card._gl) card._gl.src = null; }
+    });
+  }
+  componentDidUpdate() {
+    this.applyTheme(); this.setThumbs(); this.initDither(); this.onScroll();
+    const prev = this._prevOpen === undefined ? null : this._prevOpen;
+    this._prevOpen = this.state.open;
+    if (this.state.open !== null && this.state.open !== prev) this.onOpen(prev, 0);
+  }
+  onOpen(prev, tries) {
+    const ov = document.querySelector('[data-overlay]');
+    if (!ov) { if (tries < 20) setTimeout(() => this.onOpen(prev, tries + 1), 16); return; }
+    const hdr = document.querySelector('header');
+    if (hdr) ov.style.top = Math.round(hdr.getBoundingClientRect().height) + 'px';
+    document.documentElement.style.overflow = 'hidden';
+    ov.scrollTop = 0;
+    ov.querySelectorAll('img[data-src]').forEach((im) => { if (im.getAttribute('src') !== im.dataset.src) im.src = im.dataset.src; });
+    ov.querySelectorAll('[data-bench-track]').forEach((t) => { t.scrollLeft = 0; requestAnimationFrame(() => this.benchUpdate(t)); });
+    if (this._vio) { this._vio.disconnect(); this._vio = null; }
+    const lazyVids = ov.querySelectorAll('video[data-lazy-src]');
+    lazyVids.forEach((v) => { if (v.dataset.poster && v.getAttribute('poster') !== v.dataset.poster) v.poster = v.dataset.poster; });
+    if (lazyVids.length && 'IntersectionObserver' in window) {
+      this._vio = new IntersectionObserver((entries) => entries.forEach((en) => {
+        const v = en.target;
+        if (en.isIntersecting) {
+          if (!v.getAttribute('src')) { v.muted = true; v.loop = true; v.playsInline = true; v.preload = 'auto'; v.src = v.dataset.lazySrc; }
+          if (this.reduce) v.controls = true; else v.play().catch(() => { v.controls = true; });
+        } else if (!v.paused) v.pause();
+      }), { root: ov, rootMargin: '300px 0px' });
+      lazyVids.forEach((v) => this._vio.observe(v));
+    }
+    ov.querySelectorAll('video[data-src]').forEach((v) => { if (v.getAttribute('src') !== v.dataset.src) { v.muted = true; v.loop = true; v.playsInline = true; v.src = v.dataset.src; } if (this.reduce) { v.controls = true; } else { v.play().catch(() => { v.controls = true; }); } });
+    if (prev === null && !this.reduce) ov.animate([{ clipPath: 'inset(100% 0 0 0)' }, { clipPath: 'inset(0 0 0 0)' }], { duration: 700, easing: 'cubic-bezier(.65,0,.35,1)' });
+    ov.querySelectorAll('h2[data-shuffle], [data-shuffle]').forEach((el) => this.shuffle(el));
+    this.ovReveal(ov);
+  }
+  ovReveal(ov) {
+    if (this.ovIo) this.ovIo.disconnect();
+    const els = ov.querySelectorAll('[data-ov-reveal]');
+    if (this.reduce || !('IntersectionObserver' in window)) return;
+    const ease = 'cubic-bezier(.2,.7,.2,1)';
+    this.ovIo = new IntersectionObserver((entries) => {
+      entries.forEach((en) => {
+        if (!en.isIntersecting) return;
+        const el = en.target, im = el.querySelector('img');
+        el.style.opacity = '1'; el.style.translate = '0 0';
+        if (im) im.style.scale = '1';
+        this.ovIo.unobserve(el);
+      });
+    }, { root: ov, threshold: 0.12 });
+    els.forEach((el) => {
+      const im = el.querySelector('img');
+      el.style.transition = 'none'; el.style.opacity = '0'; el.style.translate = '0 64px';
+      if (im) { im.style.transition = 'none'; im.style.scale = '1.12'; }
+      el.getBoundingClientRect();
+      el.style.transition = `opacity 900ms ${ease}, translate 1100ms ${ease}`;
+      if (im) im.style.transition = `scale 1400ms ${ease}`;
+      this.ovIo.observe(el);
+    });
+  }
+
+  setupReveal() {
+    const ease = 'cubic-bezier(.2,.7,.2,1)';
+    document.querySelectorAll('[data-intro]').forEach((el) => {
+      if (this.reduce) return;
+      const d = Number(el.dataset.intro) * 120 + 150;
+      el.style.transform = 'translateY(105%)';
+      el.style.transition = `transform 1100ms ${ease} ${d}ms`;
+      requestAnimationFrame(() => requestAnimationFrame(() => { el.style.transform = 'translateY(0)'; }));
+    });
+    if (this.reduce || !('IntersectionObserver' in window)) return;
+    this.io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (!e.isIntersecting) return;
+        const el = e.target;
+        el.style.opacity = '1';
+        el.style.translate = '0 0';
+        this.io.unobserve(el);
+      });
+    }, { threshold: 0.15 });
+    document.querySelectorAll('[data-reveal]').forEach((el) => {
+      const d = Number(el.dataset.reveal) || 0;
+      el.style.opacity = '0';
+      el.style.translate = '0 48px';
+      el.style.transition = `opacity 900ms ${ease} ${d}ms, translate 1000ms ${ease} ${d}ms`;
+      this.io.observe(el);
+    });
+  }
+
+  tick = () => {
+    this.raf = null;
+    const vh = window.innerHeight;
+    const k = this.reduce ? 0 : (this.props.parallax ?? 1);
+
+    document.querySelectorAll('[data-px]').forEach((el) => {
+      const r = el.parentElement.getBoundingClientRect();
+      const c = r.top + r.height / 2 - vh / 2;
+      el.style.transform = `translate3d(${(-c * parseFloat(el.dataset.px) * k).toFixed(1)}px,0,0)`;
+    });
+    document.querySelectorAll('[data-py]').forEach((el) => {
+      const r = el.parentElement.getBoundingClientRect();
+      const c = r.top + r.height / 2 - vh / 2;
+      let y = c * parseFloat(el.dataset.py) * k;
+      if (el.dataset.clamp) { const m = r.height * 0.11; y = Math.max(-m, Math.min(m, y)); }
+      el.style.transform = `translate3d(0,${y.toFixed(1)}px,0)`;
+    });
+
+    const se = document.scrollingElement || document.documentElement;
+    const y = window.scrollY || se.scrollTop;
+    const max = Math.max(1, se.scrollHeight - vh);
+    if (this.progressRef.current) this.progressRef.current.style.transform = `scaleX(${(y / max).toFixed(4)})`;
+
+    let active = '';
+    ['about', 'work', 'contact'].forEach((id) => {
+      const el = document.getElementById(id);
+      if (el && el.getBoundingClientRect().top < vh * 0.4) active = id;
+    });
+    if (active !== this.state.active) this.setState({ active });
+  };
+
+  go = (e) => {
+    const id = (e.currentTarget.getAttribute('href') || '').slice(1);
+    const t = document.getElementById(id);
+    if (!t) return;
+    e.preventDefault();
+    const doScroll = () => {
+      const top = id === 'top' ? 0 : t.getBoundingClientRect().top + window.scrollY;
+      window.scrollTo({ top, behavior: this.reduce ? 'auto' : 'smooth' });
+    };
+    if (this.state.open !== null) {
+      document.documentElement.style.overflow = '';
+      if (this.ovIo) this.ovIo.disconnect();
+      this.setState({ open: null });
+      setTimeout(doScroll, 40);
+    } else doScroll();
+  };
+
+  renderVals() {
+    const vals = this.buildVals();
+    const sel = this.state.open !== null ? vals.projects[this.state.open] : null;
+    const selv = sel ? { ...sel, nextName: vals.projects[(this.state.open + 1) % vals.projects.length].name } : {};
+    if (sel && sel.story) {
+      const ai = Math.min(this.state.storyIdx || 0, sel.story.sections.length - 1);
+      selv.storyItems = sel.story.sections.map((st, i) => ({ ...st, cls: i === ai ? 'prop-tab on' : 'prop-tab', pressed: i === ai ? 'true' : 'false', pick: () => { if ((this.state.storyIdx || 0) !== i) this.setState({ storyIdx: i }); } }));
+      selv.storyActive = sel.story.sections[ai];
+      Object.assign(selv, { benchScroll: this.benchScroll, benchPrev: this.benchPrev, benchNext: this.benchNext, benchDown: this.benchDown, benchMove: this.benchMove, benchUp: this.benchUp });
+    }
+    return { ...vals, projectCountLabel: String(vals.projects.length).padStart(2, '0'), hasSel: !!sel, sel: selv, nextSel: this.nextSel, closeSel: this.closeSel };
+  }
+  buildVals() {
+    const a = this.state.active;
+    const cur = (id) => (a === id ? 'page' : undefined);
+    return {
+      go: this.go,
+      progressRef: this.progressRef,
+      showGrid: this.props.showGrid ?? true,
+      ditherBg: this.props.ditherBg ?? true,
+      curAbout: cur('about'), curWork: cur('work'), curContact: cur('contact'),
+      experience: [
+        { co: 'Nicoya Health', loc: 'Full-time', role: 'Senior Product Designer', when: 'May 2025 – Present' },
+        { co: 'NG.CASH', loc: 'Brazil', role: 'UX/UI Designer', when: 'Jul 2023 – May 2025' },
+        { co: 'Imperium Markets', loc: 'Sydney', role: 'UX/UI Designer', when: 'Jul 2019 – Apr 2023' },
+        { co: 'Loadsmart', loc: 'NY', role: 'UX/UI Designer', when: 'Jan 2019 – Jul 2019' },
+        { co: 'ArcTouch', loc: 'Brazil', role: 'UX/UI Designer', when: 'May 2018 – Jan 2019' },
+      ],
+      skills: ['#UX/UI', '#Claude', '#AI products', '#Research', '#Wireframe', '#Discovery', '#Design audit', '#User flows', '#Prototype', '#Dev support', '#Design System', '#Art Direction', '#Motion', '#CSS/HTML', '#Figma', '#Adobe suite', '#Webflow', '#Penpot'],
+      projects: [
+        { n: '01', name: 'Fives app', sector: 'Hospitality',
+          desc: 'Establishing authentic connections with your customers is the most effective way to enhance your brand presence. With this guest engagement app, hotels can transforming the guest experience into a seamless digital journey.',
+          role: "As a partner and designer involved end-to-end in the conception and evolution of the product experience and marketing, I conducted interviews with users and hotel owners, bringing greater clarity to the company's decision-making process.",
+          story: {"facts": [{"k": "My role", "v": "Partner and Head of Design, end to end"}, {"k": "Product", "v": "Guest engagement app and Fives Controller dashboard"}, {"k": "Users", "v": "Hotel guests during their stay, and the hotel teams serving them"}], "challenge": "A single negative review costs a hotel bookings, and handling guest requests by phone and at the front desk is slow and expensive. Hotels had no direct line to guests during the stay, so small problems only surfaced once they were public reviews. The goal: connect hotel and guest in real time, from check-in to checkout.", "challengeImg": "assets/p05-img_p4_16.jpg", "challengeRatio": "869 / 496", "challengeAlt": "Three Fives guest app screens: stay details with hotel services, hotel information, and a refer-a-friend reward", "quote": "Building real relationships with your guests is the best way to promote your business.", "quoteBy": "The idea behind Fives", "sections": [{"n": "01", "t": "One app, modular for every hotel", "b": "Hotels switch on only the modules they need, from schedules, menus and Wi-Fi to chat, maps, bookings and pre-check-in."}, {"n": "02", "t": "Requests before reviews", "b": "Guests open tickets with the front desk from their phone and follow them to resolution, so a leaking tap gets fixed before it becomes a one-star review."}, {"n": "03", "t": "Built-in NPS as a data asset", "b": "After the stay, guests rate cleaning, service, parking and leisure and score the hotel from 0 to 10, turning satisfaction into data that guides decisions."}, {"n": "04", "t": "Orders, bookings and live updates", "b": "Guests order from the menu to their room, book spaces and services by available time, and get real-time notifications about what's on at the hotel."}, {"n": "05", "t": "Fives Controller for hotel teams", "b": "A dashboard on web and mobile where staff run the guest experience live: rooms in use, active guests, kitchen orders, front-desk tickets and reservations."}], "outcomes": [{"v": "16+", "k": "modules hotels can switch on"}, {"v": "3", "k": "platforms: iOS, Android and web"}, {"v": "2", "k": "sides in one product: guest app and hotel dashboard"}, {"v": "4", "k": "stay areas rated in every NPS survey"}]} },
+        { n: '06', name: 'NG.CASH SKINS', sector: 'Fintech',
+          desc: "Skins lets NG.CASH users express their identity by customising the app's main screen. I helped turn it from a free extra into a collectible system with rarity tiers, drops and a store.",
+          role: "As Product Designer, I interviewed the feature's most active users, benchmarked trading cards and NFT marketplaces, designed the new Skins interface and supported developers through the build.",
+          story: {"facts": [{"k": "My role", "v": "Product Designer: research, benchmark, UI and dev support"}, {"k": "Product", "v": "Skins: themes that customise the app's main screen"}, {"k": "Users", "v": "Gen Z customers across Brazil and Latin America"}], "challenge": "Skins started as a performance fix. Digging deeper, we found a bigger opportunity: every skin was free, so none felt valuable, even though 95% of new users changed their skin within minutes and the feature was a reason people joined. The goal: turn skins into collectibles with real value, and a source of revenue for NG.CASH.", "challengeImg": "assets/ngskins-challenge.jpg", "challengeRatio": "1400 / 700", "challengeAlt": "The previous NG.CASH Skins screen: a My skins and Gallery toggle above a grid of free skins, each with an Apply skin link", "process": [{"n": "01", "t": "Research", "b": "Interviewed the feature's most active users to learn what they valued in Skins."}, {"n": "02", "t": "Benchmark", "b": "Gathered references in a Notion document, from trading cards to NFT marketplaces and interface customisation."}, {"n": "03", "t": "Production", "b": "Redesigned the interface around the feature's new rules and rarity system."}, {"n": "04", "t": "Development support", "b": "Worked alongside developers to ship the improvements as designed."}], "benchmark": {"text": "During the benchmarking phase, the focus was on finding visual and conceptual references, as well as exploring interface customization aspects and the trading card universe.", "items": [{"src": "assets/ngskins-bench-pokemon.jpg", "alt": "Pokémon cards benchmark. Points of interest: the desire to collect every card and trade with friends, value built on rarity, gamification and visual appeal"}, {"src": "assets/ngskins-bench-opensea.jpg", "alt": "OpenSea NFT marketplace benchmark. Points of interest: emphasis on the artwork, number of likes for each NFT, and the relationship between categories and rarity levels"}, {"src": "assets/ngskins-bench-rarible.jpg", "alt": "Rarible NFT marketplace benchmark. Points of interest: most active collectors highlighted, well-promoted new releases and clearly positioned filters"}]}, "quote": "Inspired by trading card games like Pokémon and Magic, we gave every skin a rarity, and with it, a value.", "quoteBy": "Pedro W. Borges, Product Designer", "quoteImg": "assets/ngskins-rarity.jpg", "quoteImgRatio": "1920 / 840", "quoteImgAlt": "Rarity levels: six skin cards ordered from less rare to more rare, Common at 98% of users, Popular 80%, Rare 50%, Legendary 20%, Exótica 2 to 5% and Bolada unique", "featureImg": "assets/ngskins-card.jpg", "featureRatio": "1920 / 955", "featureAlt": "Card structure: an annotated skin card showing the skin image, rarity colour, share of users who own it, rarity tag, skin name, description and code", "sections": [{"n": "01", "t": "A rarity system for every skin", "b": "Inspired by trading cards, skins are ranked by how many users own them into six tiers: Common, Popular, Rare, Legendary, Exótica and Bolada."}, {"n": "02", "t": "Earned, bought or found", "b": "Common skins unlock through in-app actions, Popular ones in seasonal events, Rare and Legendary in the store and limited drops, Exótica and Bolada only via special codes."}, {"n": "03", "t": "A card that shows its value", "b": "Each skin card shows its art, rarity colour and tag, the share of users who own it, its name, description and code."}, {"n": "04", "t": "A new Skins area", "b": "Simplified navigation with filters by rarity, plus a featured banner to promote seasonal campaigns and skin bundles."}, {"n": "05", "t": "Redeem codes and skin details", "b": "A straightforward flow to redeem skins with special codes, and a detail screen showing which friends own a skin and similar ones to collect."}], "video": "assets/ngskins-redeem.mp4", "videoPoster": "assets/ngskins-redeem-poster.jpg", "videoRatio": "1280 / 718", "videoAlt": "Screen recording: redeeming a skin with a special code in the NG.CASH app", "outcomes": [{"v": "95%", "k": "of new users changed their skin within minutes"}, {"v": "75%", "k": "visited Skins more than once in a month"}, {"v": "6", "k": "rarity tiers, from Common to Bolada"}, {"v": "3", "k": "ways to buy: store, limited drops and bundles"}]} },
+        { n: '02', name: 'Imperium Markets', sector: 'Fintech',
+          desc: 'Imperium Markets is a financial and regulatory technology company that focused to digitize and transform the experience for Issuers and Investors in the money market and fixed-income markets.',
+          role: 'As a UX/UI designer, I worked closely with product stakeholders, identifying problems and opportunities, conducting user interviews, and collaborating with developers to evolve the interface. I led the design of the 2021 redesign that reorganised the investor workflow.',
+          story: {"facts": [{"k": "Launched", "v": "March 2021 - Sydney, Australia"}, {"k": "Product", "v": "Cloud-hosted wholesale money market platform"}, {"k": "Users", "v": "Institutional investors trading term deposits with banks"}], "challenge": "Imperium grew fast, putting features before structure. Workflows were scattered across pages, so investors had to leave the main screen to add a trade or manage bank quotes. The goal: bring order to the platform and make room for what comes next.", "challengeImg": "assets/imperium-navigation.png", "challengeRatio": "1400 / 700", "challengeAlt": "Before and after: the old Imperium Markets sidebar with over twenty menu items, next to the updated version with top-level tabs for Holdings, RFQs, Compliance and Reports", "quote": "Since we started work on this project, the goal was making sure the organisation's goals could be achieved while attending to users' needs.", "quoteBy": "Pedro W. Borges, UX/UI Product Designer", "sections": [{"n": "01", "t": "One workspace, two levels of tabs", "b": "Every workflow lives in one workspace. Top-level tabs (Holdings, RFQs, Compliance and Reports) split into subtopics, so any feature is two clicks away."}, {"n": "02", "t": "Add a trade from anywhere", "b": "Off-platform trades can be added from any investment screen, instead of leaving for a separate page."}, {"n": "03", "t": "Highlights for what needs action", "b": "Highlights flag what needs attention, like trades maturing today or new quotes from banks, backed by keyboard shortcuts."}, {"n": "04", "t": "Featured banks in requests for quote", "b": "A Featured tab surfaces each investor's 10 most-used banks, so building a request no longer means digging through rating tabs."}, {"n": "05", "t": "Familiar, and built to grow", "b": "A familiar look for existing users, rebuilt on reusable components and colour themes so new features ship faster."}], "outcomes": [{"v": "2", "k": "clicks to reach any workflow"}, {"v": "4", "k": "topics organising every feature"}, {"v": "10", "k": "most-used banks surfaced in RFQs"}, {"v": "0", "k": "page changes to add a trade"}]},
+          linkLabel: 'Read the launch article', linkHref: 'https://imperiummarkets.medium.com/imperium-markets-releases-new-user-experience-ux-3527cea4c04c' },
+        { n: '03', name: 'ArenaZ', sector: 'Creator economy',
+          desc: 'AI powered Connection Hub: A Creator Economy Exchange built on top of our white label video platform, with the purpose of promoting meaningful connections between media & entertainment properties, consumer brands and content creators',
+          role: "As a UX/UI designer, I worked with stakeholders from the conception of the product's MVP, creating presentation materials, landing pages, and user flows focused on selling the product to investors.",
+          story: {"facts": [{"k": "Product", "v": "White-label video platform and creator economy exchange (B2B SaaS)"}, {"k": "My role", "v": "UX/UI designer from the MVP: user flows, landing pages and investor pitch"}, {"k": "Clients", "v": "Enterprise and mid-size brands, plus micro and nano creators"}, {"k": "Stage", "v": "Pre-seed startup, pitched to investors in 2024"}], "challenge": "Brands rely on Big Tech platforms for their audience and data, carry brand-safety risks and have fragile ties with small creators. Meanwhile, the 80% of creators who are micro or nano face unpredictable algorithms and weak ways to earn. The goal: give brands a video platform of their own and connect them directly with creators whose audience fits.", "challengeImg": "assets/p09-img_p8_1.jpg", "challengeRatio": "1219 / 496", "challengeAlt": "Four ArenaZ white-label app screens: core navigation, a challenge, a video reaction and a challenge vote", "process": [{"n": "01", "t": "Market landscape", "b": "Mapped the trends behind the idea: video taking over the internet, the creator economy and influencer commerce."}, {"n": "02", "t": "Customer discovery", "b": "Turned survey findings into problems and opportunities for brands, creators and audiences."}, {"n": "03", "t": "Ecosystem map", "b": "Positioned ArenaZ among agencies, creator marketplaces and social commerce tools to find its edge."}, {"n": "04", "t": "Product and pitch", "b": "Designed the video platform, the marketplace and the deck that told the story to investors."}], "quote": "A new owned media outlet for creator content, complementary to social platforms.", "quoteBy": "ArenaZ's competitive edge", "sections": [{"n": "01", "t": "A white-label video platform", "b": "Brands get their own video outlet, with first-party data, audience engagement and brand safety, published alongside their social channels."}, {"n": "02", "t": "A creator marketplace", "b": "Data models match brands with creators whose audiences fit, so micro and nano creators can partner directly, without intermediaries."}, {"n": "03", "t": "Fair pay and visibility", "b": "Monetisation models for different goals and sizes, and predictable algorithms that give smaller creators real visibility."}, {"n": "04", "t": "Trust for audiences", "b": "Clear data policies, easy privacy controls and no addictive feeds, inside the brand's own site or app with no extra downloads."}, {"n": "05", "t": "A story investors can follow", "b": "Pitch deck, landing pages and user flows that explained the market, the product and a B2B SaaS model."}], "outcomes": [{"v": "80%", "k": "of creators are micro or nano, ArenaZ's core creators"}, {"v": "$500B", "k": "creator economy (US dollars) expected by 2027"}, {"v": "1.5M", "k": "enterprise and mid-size brands worldwide"}, {"v": "2", "k": "products: video platform and creator marketplace"}]} },
+        { n: '04', name: 'FindFood', sector: 'Hackathon',
+          desc: 'FindFood is your go-to app for finding and booking restaurant reservations. Browse reviews, book tables easily, and enjoy special promotions based on your dining history. Discover dining made simple with FindFood.',
+          role: 'Findfood was a project developed during a hackathon, where I worked as a UX/UI designer, defining user flows based on the data received, as well as designing the interface and presenting the product.',
+          story: {"facts": [{"k": "My role", "v": "UX/UI designer, end to end: research, wireframes, UI and pitch"}, {"k": "Brief", "v": "Revamp the Search experience to raise bookings per user"}, {"k": "Users", "v": "Existing diners, averaging 2 reservations a week"}, {"k": "Deliverables", "v": "Moodboard, wireframes, final UI, components and prototype"}], "challenge": "FindFood lists every restaurant in town, and that was the problem. Couples scrolled and debated for half an hour until it was too late to go out, regulars repeated the same filters every night, and diners with dietary needs had no way to filter at all. The brief: revamp Search to increase bookings per user among existing users.", "challengeImg": "assets/p11-img_p10_18.jpg", "challengeRatio": "869 / 496", "challengeAlt": "Three FindFood screens: a featured list with a restaurant card and reservation button, a restaurant detail page, and the user profile with pending reviews", "quote": "Keep people focused on search, and bring reservations, reviews and options to them without breaking the flow.", "quoteBy": "Pedro W. Borges, UX/UI Product Designer", "sections": [{"n": "01", "t": "Search and filters come first", "b": "40% of booking sessions used filters, mostly price and rating, so Explore puts search and filtering up front, with a location switch to find places nearby."}, {"n": "02", "t": "A smart card that books in place", "b": "Reviews, perks, popular dishes and open slots sit on the restaurant card, so diners can reserve without opening a detail page."}, {"n": "03", "t": "Built for tonight", "b": "80% of bookings are for the next two days, so cards show live availability, like 3 slots in the next two days, with the reservation button always in reach."}, {"n": "04", "t": "Friends' reviews in the flow", "b": "Diners follow people whose taste they trust. Friends' reviews appear on the card, and a pending-reviews prompt keeps the community feed growing."}, {"n": "05", "t": "Favorites that do more", "b": "Favorites uses the same smart card, so a past 4-star place can be rebooked, reviewed or shared through quick modals."}], "outcomes": [{"v": "40%", "k": "of booking sessions used filters, now front and centre"}, {"v": "80%", "k": "of bookings within two days, answered with live slots"}, {"v": "0", "k": "detail pages needed to make a reservation"}, {"v": "4", "k": "tabs redesigned: Search, News Feed, Favorites and Account"}]} }
+      ].map((p, i, all) => ({ ...p, count: `${String(i + 1).padStart(2, '0')} / ${String(all.length).padStart(2, '0')}`, hero: {"01":[676,1016],"02":[676,1016],"03":[676,1016],"04":[676,1016],"05":[1524,995],"06":[676,1016]}[p.n] && ({ '01': 'assets/p03-img_p2_16.jpg', '02': 'assets/p06-img_p5_15.jpg', '03': 'assets/p08-img_p7_15.jpg', '04': 'assets/p10-img_p9_13.jpg', '05': 'assets/p12-img_p11_16.jpg', '06': 'assets/ngskins-overview.jpg' })[p.n], heroRatio: {"01":[676,1016],"02":[676,1016],"03":[676,1016],"04":[676,1016],"05":[1524,995],"06":[676,1016]}[p.n].join(' / '), gallery: ({"01":[["p04-img_p3_14",1219,496],["p04-img_p3_18",597,496],["p04-img_p3_19",597,496],["p05-img_p4_15",869,496],["p05-img_p4_16",869,496],["p04-img_p3_23",522,1016],["p05-img_p4_19",869,1016]],"02":[["p07-img_p6_16",869,496],["p07-img_p6_17",869,496],["imperium-dashboard",869,665]],"03":[["p09-img_p8_1",1219,496],["p09-img_p8_4",597,496],["p09-img_p8_7",597,496],["p09-img_p8_9",522,1016]],"04":[["p11-img_p10_17",869,496],["p11-img_p10_18",869,496],["p11-img_p10_15",869,1016]],"05":[],"06":[["ngskins-detail",470,890],["ngskins-area",470,890]]}[p.n] || []).map(([f, w, h]) => { const isVideo = /\.(mp4|webm)$/i.test(f); return { src: 'assets/' + (/\.[a-z0-9]+$/i.test(f) ? f : f + '.jpg'), ratio: w + ' / ' + h, span: w / h > 2 ? 2 : 1, isVideo, isImage: !isVideo, label: `${p.name} screen recording` }; }), hasGallery: ({"01":[["p04-img_p3_14",1219,496],["p04-img_p3_18",597,496],["p04-img_p3_19",597,496],["p05-img_p4_15",869,496],["p05-img_p4_16",869,496],["p04-img_p3_23",522,1016],["p05-img_p4_19",869,1016]],"02":[["p07-img_p6_16",869,496],["p07-img_p6_17",869,496],["imperium-dashboard",869,665]],"03":[["p09-img_p8_1",1219,496],["p09-img_p8_4",597,496],["p09-img_p8_7",597,496],["p09-img_p8_9",522,1016]],"04":[["p11-img_p10_17",869,496],["p11-img_p10_18",869,496],["p11-img_p10_15",869,1016]],"05":[],"06":[["ngskins-detail",470,890],["ngskins-area",470,890]]}[p.n] || []).length > 0, img: {"01":"assets/p04-img_p3_14.jpg","02":"assets/p06-img_p5_15.jpg","03":"assets/p08-img_p7_15.jpg","04":"assets/p10-img_p9_13.jpg","05":"assets/p12-img_p11_16.jpg","06":"assets/ngskins-thumb.jpg"}[p.n], aria: `Open ${p.name}`, hasStory: !!p.story, hasProcess: !!(p.story && p.story.process), hasFeature: !!(p.story && p.story.featureImg), hasQuoteImg: !!(p.story && p.story.quoteImg), hasBenchmark: !!(p.story && p.story.benchmark), hasVideo: !!(p.story && p.story.video), span: i === 0 ? '1 / -1' : 'auto', minH: i === 0 ? 'clamp(420px,66vh,660px)' : 'clamp(360px,52vh,540px)', delay: String(i === 0 ? 0 : ((i - 1) % 2) * 120), open: (e) => this.openCard(e, i), key: (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); this.openCard(e, i); } }, label: `Work ${String(i + 1).padStart(2, '0')}`, hasLink: !!p.linkLabel, slotMain: `work-${p.n}-main`, slotDetail: `work-${p.n}-detail`, phMain: `${p.name} — key screen` })),
+      socials: [
+        { name: 'LinkedIn', href: 'https://www.linkedin.com/in/pedrowborges/' },
+        { name: 'Behance', href: 'https://www.behance.net/pedrowborges' },
+        { name: 'Dribbble', href: 'https://dribbble.com/pedrowborges' },
+      ],
+    };
+  }
+}
+</script>
+</body>
+</html>
