@@ -25,7 +25,7 @@ window.PLAYGROUND_PROFILES = {
 
   // Dribbble and Behance are interleaved so related pieces don't sit side by side.
   window.PLAYGROUND = [
-    D('dribbble-orange-app.webp', 'Orange App', 'Mobile app', '10040856-Orange-App', 1600),
+    D('dribbble-orange-app.webp', 'Orange App', 'Desktop app', '10040856-Orange-App', 1600),
     B('behance-angrytaxis.png', 'Angrytaxis', 'UX/UI · App + website', '36921745/Angrytaxis-UXUI-App-Website'),
     D('dribbble-colour-coffee.gif', 'Colour Coffee', 'Branding', '4873359-Colour-Coffee'),
     B('behance-moura-mao-na-roda.png', 'Mão na Roda · Baterias Moura', 'Art direction · Website', '28837113/DASite-Mao-na-Roda-Baterias-Moura'),
@@ -35,7 +35,7 @@ window.PLAYGROUND_PROFILES = {
     B('behance-vitarella-aprendi-com-ela.jpg', 'Aprendi com ela · Vitarella', 'Hotsite', '16795379/Hotsite-Aprendi-com-ela-Vitarella'),
     D('dribbble-hackathon360-kv-01.webp', 'Hackathon 360 · Key Visual #01', 'Key visual', '4271543-Hackathon-360-Key-Visual-01'),
     B('behance-tempo-e-dinheiro.jpg', 'Tempo é dinheiro', 'App', '15883571/App-Tempo-dinheiro'),
-    D('dribbble-orange-app-layers.webp', 'Orange App · Layers', 'Mobile app', '10040840-Orange-App-layers', 1600),
+    D('dribbble-orange-app-layers.webp', 'Orange App · Layers', 'Desktop app', '10040840-Orange-App-layers', 1600),
     B('behance-copa-folha.png', 'Copa Folha · Folha de Pernambuco', 'Website', '28999477/Site-Copa-Folha-Folha-de-Pernambuco'),
     D('dribbble-hortalivre-app.webp', 'HortaLivre · Mobile App', 'Mobile app', '4265421-HortaLivre-Mobile-App'),
     B('behance-shopping-recife-caca-chocolate.jpg', 'Caça ao chocolate · Shopping Recife', 'App', '10869723/App-Caca-ao-chocolate-Shopping-Recife'),
@@ -47,7 +47,7 @@ window.PLAYGROUND_PROFILES = {
     B('behance-r2-power-ballet.png', 'R2 · Power Ballet', 'Website', '28841065/R2-Power-Ballet'),
     D('dribbble-hackathon360-kv-02.webp', 'Hackathon 360 · Key Visual #02', 'Key visual', '4271549-Hackathon-360-Key-Visual-02'),
     B('behance-vitarella-sempre-bom.jpg', 'É sempre bom · Vitarella', 'Hotsite', '16080937/Hotsite-E-sempre-bom-Vitarella'),
-    D('dribbble-orange-app-2.webp', 'Orange App', 'Mobile app', '10040801-Orange-App', 1600),
+    D('dribbble-orange-app-2.webp', 'Orange App', 'Desktop app', '10040801-Orange-App', 1600),
     B('behance-um-brinde-a-amizade.jpg', 'Um brinde à amizade', 'Promotion', '15878777/Promocao-Um-brinde-a-amizade'),
     D('dribbble-hortalivre-landing.webp', 'HortaLivre · Landing', 'Landing page', '4265417-HortaLivre-Landing'),
     B('behance-moura-pai-foi-mal.png', 'Pai, foi mal pelo carro! · Baterias Moura', 'Art direction · Website', '28851367/DASite-Pai-foi-mal-pelo-carro-Baterias-Moura'),
