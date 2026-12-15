@@ -73,6 +73,7 @@ article[data-hover="card"]:hover .plus, article[data-hover="card"]:focus-visible
 @media (prefers-reduced-motion: reduce) { .pwb-mark .pwb-rest, .pwb-mark .pwb-sq { transition:none; } }
 html:root { --color-accent: #B6FF1C; --color-accent-2: #B6FF1C; --color-accent-100: oklch(0.97 0.05 128); --color-accent-200: oklch(0.95 0.11 128); --color-accent-300: oklch(0.93 0.19 128); --color-accent-400: oklch(0.86 0.21 128); --color-accent-500: oklch(0.78 0.2 128); --color-accent-600: oklch(0.8 0.21 128); --color-accent-700: oklch(0.52 0.14 128); --color-accent-800: oklch(0.42 0.11 128); --color-accent-900: oklch(0.28 0.07 128); }
 html:root, html[data-theme] { --color-accent-700: var(--color-accent);  --color-bg: color-mix(in oklch, var(--color-neutral-900) 45%, black); --color-text: var(--color-neutral-100); --color-divider: color-mix(in srgb, var(--color-neutral-100) 16%, transparent); color-scheme: dark; }
+@media (max-width: 560px) { .share-btn { padding-left: 14px; padding-right: 14px; } .share-btn .share-txt { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; } }
 </style>
 </helmet>
 <div style="position:relative; overflow-x:clip; color:var(--color-text); font-family:var(--font-body);">
@@ -274,8 +275,11 @@ html:root, html[data-theme] { --color-accent-700: var(--color-accent);  --color-
   <div data-overlay="1" role="dialog" aria-modal="true" aria-label="{{ sel.name }}" style="position:fixed; left:0; right:0; bottom:0; top:65px; z-index:35; background:var(--color-bg); color:var(--color-text); overflow-y:auto; overscroll-behavior:contain; font-family:var(--font-body);">
     <div style="position:sticky; top:0; z-index:2; background:color-mix(in srgb, var(--color-bg) 88%, transparent); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); border-bottom:1px solid var(--color-divider);">
       <div style="max-width:1320px; margin:0 auto; padding:10px clamp(20px,5vw,72px); box-sizing:border-box; display:flex; justify-content:space-between; align-items:center; gap:16px;">
-        <span style="font-size:13px; letter-spacing:0.08em; font-weight:600; font-feature-settings:'tnum' 1; color:var(--color-accent);">{{ sel.count }}</span>
+        <span style="font-size:13px; letter-spacing:0.08em; font-weight:600; font-feature-settings:'tnum' 1; color:var(--color-accent); white-space:nowrap;">{{ sel.count }}</span>
         <div style="display:flex; gap:12px;">
+          <button type="button" class="btn btn-secondary share-btn" data-hover="link" onClick="{{ shareSel }}" aria-label="{{ shareLabel }}" style="color:var(--color-text); gap:8px; text-transform:uppercase; letter-spacing:0.06em;"><span class="share-txt" aria-live="polite">{{ shareLabel }}</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg>
+          </button>
           <button type="button" class="btn btn-secondary" data-hover="link" onClick="{{ nextSel }}" style="color:var(--color-text); gap:8px; text-transform:uppercase; letter-spacing:0.06em;"><span data-shuffle="1">Next project</span>
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
           </button>
@@ -678,6 +682,46 @@ class Component extends DCLogic {
     this._srcs[i] = this.slotSrc(card);
     this.setState({ open: i, storyIdx: 0 });
   };
+  projectUrl(i) {
+    const p = this.buildVals().projects[i];
+    return location.href.split('#')[0] + '#work/' + p.slug;
+  }
+  hashIndex() {
+    const m = /^#work\/([a-z0-9-]+)/i.exec(location.hash || '');
+    if (!m) return null;
+    const i = this.buildVals().projects.findIndex((p) => p.slug === m[1].toLowerCase());
+    return i < 0 ? null : i;
+  }
+  syncHash(prev) {
+    const open = this.state.open;
+    if (open === null) {
+      if (this.hashIndex() !== null) history.replaceState(null, '', location.pathname + location.search + '#work');
+      return;
+    }
+    const url = this.projectUrl(open);
+    if (location.href === url) return;
+    if (prev === null) history.pushState(null, '', url); else history.replaceState(null, '', url);
+  }
+  onHash = () => {
+    const i = this.hashIndex();
+    if (i === null) { if (this.state.open !== null) this.closeSel(); return; }
+    if (i !== this.state.open) this.setState({ open: i, storyIdx: 0 });
+  };
+  shareSel = async () => {
+    if (this.state.open === null) return;
+    const url = this.projectUrl(this.state.open);
+    const name = this.buildVals().projects[this.state.open].name;
+    const touch = window.matchMedia('(hover: none)').matches;
+    if (touch && navigator.share) { try { await navigator.share({ title: name + ' · Pedro W. Borges', url }); } catch (err) {} return; }
+    try { await navigator.clipboard.writeText(url); }
+    catch (err) {
+      const ta = document.createElement('textarea'); ta.value = url; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); } catch (e2) {} ta.remove();
+    }
+    clearTimeout(this._copyT);
+    this.setState({ copied: true });
+    this._copyT = setTimeout(() => this.setState({ copied: false }), 2000);
+  };
   closeSel = () => {
     if (this.ovIo) this.ovIo.disconnect();
     const ov = document.querySelector('[data-overlay]');
@@ -709,6 +753,14 @@ class Component extends DCLogic {
     window.addEventListener('pointerdown', this.onDitherDown, { passive: true });
     this.initDither();
     this.tick();
+    window.addEventListener('hashchange', this.onHash);
+    window.addEventListener('popstate', this.onHash);
+    const deep = this.hashIndex();
+    if (deep !== null) {
+      const w = document.getElementById('work');
+      if (w) window.scrollTo(0, w.getBoundingClientRect().top + window.scrollY);
+      this.setState({ open: deep, storyIdx: 0 });
+    }
   }
   initDither() {
     const cv = document.querySelector('canvas[data-dither]');
@@ -797,6 +849,8 @@ class Component extends DCLogic {
     if (this._dz) cancelAnimationFrame(this._dz.raf);
     this._dz = null;
     window.removeEventListener('pointerdown', this.onDitherDown);
+    window.removeEventListener('hashchange', this.onHash);
+    window.removeEventListener('popstate', this.onHash);
     window.removeEventListener('scroll', this.onScroll);
     document.removeEventListener('scroll', this.onScroll, true);
     window.removeEventListener('resize', this.onScroll);
@@ -819,6 +873,7 @@ class Component extends DCLogic {
     this.applyTheme(); this.setThumbs(); this.initDither(); this.onScroll();
     const prev = this._prevOpen === undefined ? null : this._prevOpen;
     this._prevOpen = this.state.open;
+    if (this.state.open !== prev) this.syncHash(prev);
     if (this.state.open !== null && this.state.open !== prev) this.onOpen(prev, 0);
   }
   onOpen(prev, tries) {
@@ -959,7 +1014,7 @@ class Component extends DCLogic {
       selv.storyActive = sel.story.sections[ai];
       Object.assign(selv, { benchScroll: this.benchScroll, benchPrev: this.benchPrev, benchNext: this.benchNext, benchDown: this.benchDown, benchMove: this.benchMove, benchUp: this.benchUp });
     }
-    return { ...vals, projectCountLabel: String(vals.projects.length).padStart(2, '0'), hasSel: !!sel, sel: selv, nextSel: this.nextSel, closeSel: this.closeSel };
+    return { ...vals, projectCountLabel: String(vals.projects.length).padStart(2, '0'), hasSel: !!sel, sel: selv, nextSel: this.nextSel, closeSel: this.closeSel, shareSel: this.shareSel, shareLabel: this.state.copied ? 'Link copied' : 'Copy link' };
   }
   buildVals() {
     const a = this.state.active;
@@ -1000,7 +1055,7 @@ class Component extends DCLogic {
           desc: 'FindFood is your go-to app for finding and booking restaurant reservations. Browse reviews, book tables easily, and enjoy special promotions based on your dining history. Discover dining made simple with FindFood.',
           role: 'Findfood was a project developed during a hackathon, where I worked as a UX/UI designer, defining user flows based on the data received, as well as designing the interface and presenting the product.',
           story: {"facts": [{"k": "My role", "v": "UX/UI designer, end to end: research, wireframes, UI and pitch"}, {"k": "Brief", "v": "Revamp the Search experience to raise bookings per user"}, {"k": "Users", "v": "Existing diners, averaging 2 reservations a week"}, {"k": "Deliverables", "v": "Moodboard, wireframes, final UI, components and prototype"}], "challenge": "FindFood lists every restaurant in town, and that was the problem. Couples scrolled and debated for half an hour until it was too late to go out, regulars repeated the same filters every night, and diners with dietary needs had no way to filter at all. The brief: revamp Search to increase bookings per user among existing users.", "challengeImg": "assets/p11-img_p10_18.jpg", "challengeRatio": "869 / 496", "challengeAlt": "Three FindFood screens: a featured list with a restaurant card and reservation button, a restaurant detail page, and the user profile with pending reviews", "quote": "Keep people focused on search, and bring reservations, reviews and options to them without breaking the flow.", "quoteBy": "Pedro W. Borges, UX/UI Product Designer", "sections": [{"n": "01", "t": "Search and filters come first", "b": "40% of booking sessions used filters, mostly price and rating, so Explore puts search and filtering up front, with a location switch to find places nearby."}, {"n": "02", "t": "A smart card that books in place", "b": "Reviews, perks, popular dishes and open slots sit on the restaurant card, so diners can reserve without opening a detail page."}, {"n": "03", "t": "Built for tonight", "b": "80% of bookings are for the next two days, so cards show live availability, like 3 slots in the next two days, with the reservation button always in reach."}, {"n": "04", "t": "Friends' reviews in the flow", "b": "Diners follow people whose taste they trust. Friends' reviews appear on the card, and a pending-reviews prompt keeps the community feed growing."}, {"n": "05", "t": "Favorites that do more", "b": "Favorites uses the same smart card, so a past 4-star place can be rebooked, reviewed or shared through quick modals."}], "outcomes": [{"v": "40%", "k": "of booking sessions used filters, now front and centre"}, {"v": "80%", "k": "of bookings within two days, answered with live slots"}, {"v": "0", "k": "detail pages needed to make a reservation"}, {"v": "4", "k": "tabs redesigned: Search, News Feed, Favorites and Account"}]} }
-      ].map((p, i, all) => ({ ...p, count: `${String(i + 1).padStart(2, '0')} / ${String(all.length).padStart(2, '0')}`, hero: {"01":[676,1016],"02":[676,1016],"03":[676,1016],"04":[676,1016],"05":[1524,995],"06":[676,1016]}[p.n] && ({ '01': 'assets/p03-img_p2_16.jpg', '02': 'assets/p06-img_p5_15.jpg', '03': 'assets/p08-img_p7_15.jpg', '04': 'assets/p10-img_p9_13.jpg', '05': 'assets/p12-img_p11_16.jpg', '06': 'assets/ngskins-overview.jpg' })[p.n], heroRatio: {"01":[676,1016],"02":[676,1016],"03":[676,1016],"04":[676,1016],"05":[1524,995],"06":[676,1016]}[p.n].join(' / '), gallery: ({"01":[["p04-img_p3_14",1219,496],["p04-img_p3_18",597,496],["p04-img_p3_19",597,496],["p05-img_p4_15",869,496],["p05-img_p4_16",869,496],["p04-img_p3_23",522,1016],["p05-img_p4_19",869,1016]],"02":[["p07-img_p6_16",869,496],["p07-img_p6_17",869,496],["imperium-dashboard",869,665]],"03":[["p09-img_p8_1",1219,496],["p09-img_p8_4",597,496],["p09-img_p8_7",597,496],["p09-img_p8_9",522,1016]],"04":[["p11-img_p10_17",869,496],["p11-img_p10_18",869,496],["p11-img_p10_15",869,1016]],"05":[],"06":[["ngskins-detail",470,890],["ngskins-area",470,890]]}[p.n] || []).map(([f, w, h]) => { const isVideo = /\.(mp4|webm)$/i.test(f); return { src: 'assets/' + (/\.[a-z0-9]+$/i.test(f) ? f : f + '.jpg'), ratio: w + ' / ' + h, span: w / h > 2 ? 2 : 1, isVideo, isImage: !isVideo, label: `${p.name} screen recording` }; }), hasGallery: ({"01":[["p04-img_p3_14",1219,496],["p04-img_p3_18",597,496],["p04-img_p3_19",597,496],["p05-img_p4_15",869,496],["p05-img_p4_16",869,496],["p04-img_p3_23",522,1016],["p05-img_p4_19",869,1016]],"02":[["p07-img_p6_16",869,496],["p07-img_p6_17",869,496],["imperium-dashboard",869,665]],"03":[["p09-img_p8_1",1219,496],["p09-img_p8_4",597,496],["p09-img_p8_7",597,496],["p09-img_p8_9",522,1016]],"04":[["p11-img_p10_17",869,496],["p11-img_p10_18",869,496],["p11-img_p10_15",869,1016]],"05":[],"06":[["ngskins-detail",470,890],["ngskins-area",470,890]]}[p.n] || []).length > 0, img: {"01":"assets/p04-img_p3_14.jpg","02":"assets/p06-img_p5_15.jpg","03":"assets/p08-img_p7_15.jpg","04":"assets/p10-img_p9_13.jpg","05":"assets/p12-img_p11_16.jpg","06":"assets/ngskins-thumb.jpg"}[p.n], aria: `Open ${p.name}`, hasStory: !!p.story, hasProcess: !!(p.story && p.story.process), hasFeature: !!(p.story && p.story.featureImg), hasQuoteImg: !!(p.story && p.story.quoteImg), hasBenchmark: !!(p.story && p.story.benchmark), hasVideo: !!(p.story && p.story.video), span: i === 0 ? '1 / -1' : 'auto', minH: i === 0 ? 'clamp(420px,66vh,660px)' : 'clamp(360px,52vh,540px)', delay: String(i === 0 ? 0 : ((i - 1) % 2) * 120), open: (e) => this.openCard(e, i), key: (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); this.openCard(e, i); } }, label: `Work ${String(i + 1).padStart(2, '0')}`, hasLink: !!p.linkLabel, slotMain: `work-${p.n}-main`, slotDetail: `work-${p.n}-detail`, phMain: `${p.name} — key screen` })),
+      ].map((p, i, all) => ({ ...p, count: `${String(i + 1).padStart(2, '0')} / ${String(all.length).padStart(2, '0')}`, hero: {"01":[676,1016],"02":[676,1016],"03":[676,1016],"04":[676,1016],"05":[1524,995],"06":[676,1016]}[p.n] && ({ '01': 'assets/p03-img_p2_16.jpg', '02': 'assets/p06-img_p5_15.jpg', '03': 'assets/p08-img_p7_15.jpg', '04': 'assets/p10-img_p9_13.jpg', '05': 'assets/p12-img_p11_16.jpg', '06': 'assets/ngskins-overview.jpg' })[p.n], heroRatio: {"01":[676,1016],"02":[676,1016],"03":[676,1016],"04":[676,1016],"05":[1524,995],"06":[676,1016]}[p.n].join(' / '), gallery: ({"01":[["p04-img_p3_14",1219,496],["p04-img_p3_18",597,496],["p04-img_p3_19",597,496],["p05-img_p4_15",869,496],["p05-img_p4_16",869,496],["p04-img_p3_23",522,1016],["p05-img_p4_19",869,1016]],"02":[["p07-img_p6_16",869,496],["p07-img_p6_17",869,496],["imperium-dashboard",869,665]],"03":[["p09-img_p8_1",1219,496],["p09-img_p8_4",597,496],["p09-img_p8_7",597,496],["p09-img_p8_9",522,1016]],"04":[["p11-img_p10_17",869,496],["p11-img_p10_18",869,496],["p11-img_p10_15",869,1016]],"05":[],"06":[["ngskins-detail",470,890],["ngskins-area",470,890]]}[p.n] || []).map(([f, w, h]) => { const isVideo = /\.(mp4|webm)$/i.test(f); return { src: 'assets/' + (/\.[a-z0-9]+$/i.test(f) ? f : f + '.jpg'), ratio: w + ' / ' + h, span: w / h > 2 ? 2 : 1, isVideo, isImage: !isVideo, label: `${p.name} screen recording` }; }), hasGallery: ({"01":[["p04-img_p3_14",1219,496],["p04-img_p3_18",597,496],["p04-img_p3_19",597,496],["p05-img_p4_15",869,496],["p05-img_p4_16",869,496],["p04-img_p3_23",522,1016],["p05-img_p4_19",869,1016]],"02":[["p07-img_p6_16",869,496],["p07-img_p6_17",869,496],["imperium-dashboard",869,665]],"03":[["p09-img_p8_1",1219,496],["p09-img_p8_4",597,496],["p09-img_p8_7",597,496],["p09-img_p8_9",522,1016]],"04":[["p11-img_p10_17",869,496],["p11-img_p10_18",869,496],["p11-img_p10_15",869,1016]],"05":[],"06":[["ngskins-detail",470,890],["ngskins-area",470,890]]}[p.n] || []).length > 0, img: {"01":"assets/p04-img_p3_14.jpg","02":"assets/p06-img_p5_15.jpg","03":"assets/p08-img_p7_15.jpg","04":"assets/p10-img_p9_13.jpg","05":"assets/p12-img_p11_16.jpg","06":"assets/ngskins-thumb.jpg"}[p.n], aria: `Open ${p.name}`, hasStory: !!p.story, hasProcess: !!(p.story && p.story.process), hasFeature: !!(p.story && p.story.featureImg), hasQuoteImg: !!(p.story && p.story.quoteImg), hasBenchmark: !!(p.story && p.story.benchmark), hasVideo: !!(p.story && p.story.video), span: i === 0 ? '1 / -1' : 'auto', minH: i === 0 ? 'clamp(420px,66vh,660px)' : 'clamp(360px,52vh,540px)', delay: String(i === 0 ? 0 : ((i - 1) % 2) * 120), slug: p.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, ''), open: (e) => this.openCard(e, i), key: (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); this.openCard(e, i); } }, label: `Work ${String(i + 1).padStart(2, '0')}`, hasLink: !!p.linkLabel, slotMain: `work-${p.n}-main`, slotDetail: `work-${p.n}-detail`, phMain: `${p.name} — key screen` })),
       socials: [
         { name: 'LinkedIn', href: 'https://www.linkedin.com/in/pedrowborges/' },
         { name: 'Behance', href: 'https://www.behance.net/pedrowborges' },
