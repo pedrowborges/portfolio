@@ -11,6 +11,7 @@
 <meta property="og:description" content="Over a decade designing product experiences with startups and digital agencies across the globe.">
 <link rel="stylesheet" href="ds/styles.css">
 <link rel="stylesheet" href="ds/site.css">
+<link rel="stylesheet" href="playground/playground.css">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="favicon.svg">
 <script src="./support.js"></script>
@@ -197,7 +198,7 @@ html:root, html[data-theme] { --color-accent-700: var(--color-accent);  --color-
     <div data-px="0.5" aria-hidden="true" style="white-space:nowrap; font-family:var(--font-heading); font-weight:var(--font-heading-weight); text-transform:uppercase; font-size:clamp(80px,14vw,220px); line-height:0.9; margin-left:-40vw;">Selected work — Selected work — Selected work</div>
   </div>
 
-  <div class="work-grid" style="max-width:1320px; margin:0 auto; padding:0 clamp(20px,5vw,72px) 160px; box-sizing:border-box; display:grid; gap:32px;">
+  <div class="work-grid" style="position:relative; z-index:2; max-width:1320px; margin:0 auto; padding:0 clamp(20px,5vw,72px) 0; box-sizing:border-box; display:grid; gap:32px;">
     <sc-for list="{{ projects }}" as="p" hint-placeholder-count="5">
       <article class="blueprint" data-hover="card" data-reveal="{{ p.delay }}" data-screen-label="{{ p.label }}" tabindex="0" role="button" aria-label="{{ p.aria }}" onClick="{{ p.open }}" onKeyDown="{{ p.key }}" style="grid-column:{{ p.span }}; min-width:0; min-height:{{ p.minH }}; box-sizing:border-box; padding:28px; display:flex; flex-direction:column; cursor:pointer; isolation:isolate;">
         <div style="position:absolute; inset:0; overflow:hidden; z-index:0;">
@@ -221,6 +222,19 @@ html:root, html[data-theme] { --color-accent-700: var(--color-accent);  --color-
         <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
       </article>
     </sc-for>
+  </div>
+</section>
+
+<section id="playground" data-screen-label="Playground" class="pg-stage">
+  <div class="pg-stage-canvas" data-pg-open="1" aria-hidden="true"><span class="pg-teaser-rows" data-pg-teaser="1"></span></div>
+  <div class="pg-stage-content">
+    <p data-reveal="0" class="pg-stage-lead">Explorations, visuals and side projects, outside the case studies.</p>
+    <p data-reveal="100" class="pg-stage-sub">An open canvas of shots from Dribbble and Behance. Drag to wander, click any piece to see the details.</p>
+    <div data-reveal="150">
+      <button type="button" class="btn btn-primary" data-pg-open="1" data-hover="link" style="gap:10px; font-size:16px; padding:14px 22px; text-transform:uppercase; letter-spacing:0.06em;"><span data-shuffle="1">Open playground</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"></path><path d="M9 21H3v-6"></path><path d="M21 3l-7 7"></path><path d="M3 21l7-7"></path></svg>
+      </button>
+    </div>
   </div>
 </section>
 
@@ -996,5 +1010,7 @@ class Component extends DCLogic {
   }
 }
 </script>
+<script src="playground/playground-data.js"></script>
+<script src="playground/playground.js"></script>
 </body>
 </html>
